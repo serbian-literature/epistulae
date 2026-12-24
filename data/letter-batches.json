@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "count": 2200,
+  "version": 12,
+  "count": 2237,
   "batches": [
     {
       "path": "data/letters.json",
@@ -79,6 +79,12 @@
       "encoding": "gzip",
       "count": 35,
       "source": "Vukova prepiska I and III, independently attributed family and institutional correspondence"
+    },
+    {
+      "path": "data/letters-vuk-123-dated37.json.gz",
+      "encoding": "gzip",
+      "count": 37,
+      "source": "Vukova prepiska I–III, recovered written dates and explicit printed partial date ranges"
     }
   ],
   "translations": [
@@ -88,6 +94,34 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-root15.json",
+      "count": 15,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-123-pilot15-b02.json",
+      "count": 15,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-agent5.json",
+      "count": 5,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    }
+  ],
+  "source_patches": [
+    {
+      "path": "data/vuk-123-source-patches.json",
+      "count": 7,
+      "validation": "old_source_sha256"
     }
   ]
 }

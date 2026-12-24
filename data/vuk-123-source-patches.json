@@ -1,0 +1,97 @@
+[
+  {
+    "id": "vuk-prepiska-v1-s17-n271",
+    "old_source_sha256": "e148d49b96768350041816b485af4c37c25b23bf71c97f0f247d98ec47fd89ae",
+    "changes": {
+      "source_sha256": "7855f93d761883fbe3a8eb6fca72420352f9e77c010c8d2354006e6c466a34ff",
+      "text_original": "Wien den 27ten Aug. 1833.\n\nFreund!\n\nDa man bei Ihnen nicht weiss, wann Sie zurückkommen,\nund Sie vielleicht auf den Brief antworten wollen, so schicke\nich ihn Ihnen zu. -- v. Schmid wird Sie gesprochen haben?\nDas MS. des Petrovics hab' ich längst, vor 3 Wochen, erledigt,\nmehr ja als nein; aber das letzte Wort weis ich nicht, vielleicht\nwissen es die Mechitaristen. Kommen Sie nur bald wieder, wo\nmöglich, ganz geheilt.\n\n[Споља:] S-r Wohlgeboren\nHerr Wolf Steph. Karagdieh (P. T.)\nWien[1]\n\n[Ориг. у арх. С. К. Академије бр. 1780.]\n\n[1] било Ofen па превучено."
+    },
+    "evidence": "Printed page 451, footnote below letter 273 explicitly applies to footnote marker after the address Wien in letter 271. The address first read Ofen, crossed out.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%201%20%281907%29.pdf#page=482"
+  },
+  {
+    "id": "vuk-prepiska-v2-s42-n020",
+    "old_source_sha256": "538c0258e68d0dfacb2019c85b86f3b87896eb29d9ccde8147367c7d681a4f20",
+    "changes": {
+      "source_sha256": "a78ada13797284847a05b1a4c779fc265b9d009e04c6b71bfb4d38b32186cc8c",
+      "text_sr": "Любезный Вуче!\nВидећи изъ писма вашегъ одъ 2. т. м., да се іоште у\nЗемуну налазите, являмъ вамъ, да самъ грамматику Србску,\nпосвећену ми одъ Гримма, исправно приміо. И нѣму ћу до\nмало времена одговорити, и благодарити по достоянію; празнимъ писмомъ нећу да га посѣтимъ.\nВама пакъ, желећи срећанъ путь, остаемъ\n№359.\nУ Крагоевцу 6. Юлія 1824.\nвашъ доброжелатель\nМилошъ Обреновићъ,\nКнязь Сербскій.\n\n[Споља: Высокоученому\nГ. Вуку Стеф. Караџићу\nдоктору философіе\nу Земуну.\n\n[Ориг. у арх. С. К. Академије бр. 2300]"
+    },
+    "evidence": "Printed page 562: actual reading іоште (still), not OCR поште.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%202%20%281908%29.pdf#page=586"
+  },
+  {
+    "id": "vuk-prepiska-v3-s67-n017",
+    "old_source_sha256": "350bb713dc9b7c2d734f3387bd26abf9158a941f1b567b4bac615a7b946b618a",
+    "changes": {
+      "source_sha256": "0d61561056957694582fa88e357a51019c9bf6d38627c0c46b06ec5bf4ad8549",
+      "language": "ru",
+      "source_language": "ru",
+      "text_sr": null,
+      "text_original": "Милостивый Государь,\nѲеодоръ Павловичъ!\n\nПрилагаемый у сей пакеть осмѣливаюсь посредствомь В.\nІІ. послать Петру Петровићу ф. Геце. Прося покорнѣйше о\nврученіи онаго и извиненіи сей смѣлости моей и поручая себя\nвашей милости и покровительству съ . . . .\n\nВѣна 7/19. Јюня 827.\n\n[Вуков концепат у арх. С. К. Академије бр. 2808]"
+    },
+    "evidence": "Printed page 449 source explicitly displays ellipsis after съ, and language is Russian, not Serbian.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%203%20%281909%29.pdf#page=479"
+  },
+  {
+    "id": "vuk-prepiska-v3-s85-n005",
+    "old_source_sha256": "8d0287414e4f83cd17651782b1edfd255a7c9a7fe6e9a9ab0f5a2299ffa0f69f",
+    "changes": {
+      "language": "ru",
+      "source_language": "ru",
+      "text_sr": null,
+      "text_original": "Кеппенъ, свидѣтельствуя свое почтеніе Вуку Стефановичу,\nдолгомъ щитаеть благодарить почтеннаго Сербскаго Литера\nтора за послѣднее письмо его, и въ тоже время препроводить\nтребованные имъ „Разговоры и пр. “.\nС п. Б.\n24. Дек. 1825. г.\n[Ориг. у арх. С. К. Академије бр. 2882]"
+    },
+    "evidence": "Printed page 557–558 entire source is Russian.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%203%20%281909%29.pdf#page=587"
+  },
+  {
+    "id": "vuk-prepiska-v1-s17-n140",
+    "old_source_sha256": "26e4eff7b710e986d5844ccc43d99bf6fd56cb31e6fc98edca10e069f4d1d5e5",
+    "changes": {
+      "date": "1827-01-28",
+      "date_label": "У Пожаревцу 28. јануара (по нашем) 1827.",
+      "date_certainty": "exact-as-printed",
+      "place_id": "pozarevac",
+      "place_sr": "Пожаревац",
+      "place_en": "Požarevac",
+      "lat": 44.621,
+      "lon": 21.187,
+      "place_certainty": "explicit-city-facsimile",
+      "co_sender_ids": [
+        "dimitrije-davidovic"
+      ],
+      "co_sender_names_sr": [
+        "Димитрије Давидовић"
+      ]
+    },
+    "evidence": "Printed body date explicitly 28 January 1827 in Požarevac; body includes separate greeting written by Dimitrije Davidović.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%201%20%281907%29.pdf#page=326"
+  },
+  {
+    "id": "vuk-prepiska-v2-s22-n032",
+    "old_source_sha256": "22828286a3dac5ec012de2e56e02968a6053c871f8571516a3d739382368b80a",
+    "changes": {
+      "date": "1849-03-01",
+      "date_label": "Donnerstag den 1-ten Merz [1849].",
+      "date_certainty": "editorial-year-as-printed"
+    },
+    "evidence": "Printed letter explicitly states Thursday, 1 March [1849].",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%202%20%281908%29.pdf#page=81"
+  },
+  {
+    "id": "vuk-prepiska-v2-s23-n001",
+    "old_source_sha256": "0915e3853fe58856c5c755df833e170f75dd481609c73f557b900bbdcf56cc77",
+    "changes": {
+      "sender_id": "dimitrije-davidovic-dimitrije-frusic",
+      "sender_ids": [
+        "dimitrije-davidovic",
+        "dimitrije-frusic"
+      ],
+      "sender_name_sr": "Димитрије Давидовић и Димитрије Фрушић",
+      "sender_name_en": "Dimitrije Davidović and Dimitrije Frušić",
+      "title": "Писмо: Димитрије Давидовић и Димитрије Фрушић → Вук Стефановић Караџић"
+    },
+    "evidence": "Printed signature expressly Давідовичь и Фрушичь; joint letter, not separate letters.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%202%20%281908%29.pdf#page=92"
+  }
+]
