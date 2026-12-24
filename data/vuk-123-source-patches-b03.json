@@ -1,0 +1,29 @@
+[
+  {
+    "id": "vuk-prepiska-v2-s22-n034",
+    "old_source_sha256": "4ca03bd4f1b93a63189c16c664f282f979f483aefa74c4c0c2b5833214a9e2fc",
+    "changes": {
+      "date": "1850-04-25",
+      "date_label": "B., 25. April 1850.",
+      "date_certainty": "exact-as-printed"
+    },
+    "evidence": "Original printed closing explicitly B. 25. April 1850.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%202%20%281908%29.pdf#page=83"
+  },
+  {
+    "id": "vuk-prepiska-v1-s17-n187",
+    "old_source_sha256": "4af1b3feeaef0cb39cdfbdf839a8d85b801ae934953d249b25441c7c74fbe6b7",
+    "changes": {
+      "sender_id": "vuk-karadzic-dimitrije-davidovic",
+      "sender_ids": [
+        "vuk-karadzic",
+        "dimitrije-davidovic"
+      ],
+      "sender_name_sr": "Вук Стефановић Караџић и Димитрије Давидовић",
+      "sender_name_en": "Vuk Stefanović Karadžić and Dimitrije Davidović",
+      "title": "Писмо: Вук Стефановић Караџић и Димитрије Давидовић → Јернеј Копитар"
+    },
+    "evidence": "The letter explicitly says both Vuk and Mr Davidović are writing together, and bears both signatures.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%201%20%281907%29.pdf#page=371"
+  }
+]

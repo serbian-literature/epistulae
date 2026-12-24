@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "count": 2237,
   "batches": [
     {
@@ -115,6 +115,41 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-agent5b.json",
+      "count": 5,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-agent4c.json",
+      "count": 4,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-123-pilot15-b03.json",
+      "count": 15,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-grimm-circular.json",
+      "count": 1,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-grimm-grammar.json",
+      "count": 2,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -122,6 +157,15 @@
       "path": "data/vuk-123-source-patches.json",
       "count": 7,
       "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-123-source-patches-b03.json",
+      "count": 2,
+      "validation": "old_source_sha256"
     }
-  ]
+  ],
+  "mentions": {
+    "path": "data/mention-index.json",
+    "source": "Verified historical mentions and authentic archival illustrations"
+  }
 }
