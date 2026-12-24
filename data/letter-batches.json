@@ -1,6 +1,6 @@
 {
-  "version": 24,
-  "count": 2569,
+  "version": 25,
+  "count": 2586,
   "batches": [
     {
       "path": "data/letters.json",
@@ -193,6 +193,12 @@
       "encoding": "gzip",
       "count": 7,
       "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/batches/njegos-1926-001.json.gz",
+      "encoding": "gzip",
+      "count": 17,
+      "source": "Dušan Vuksan, ed., Spomenica Petra II Petrovića Njegoša Vladike Rada, Cetinje 1926, letters VII–XXV (selected), facsimile-transcribed."
     }
   ],
   "translations": [
@@ -346,6 +352,13 @@
     {
       "path": "data/translations-vuk-v24.json",
       "count": 15,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations/vuk-4567-bodypass-en-p.json",
+      "count": 3,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
