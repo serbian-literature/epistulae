@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "count": 2624,
+  "version": 28,
+  "count": 2641,
   "batches": [
     {
       "path": "data/letters.json",
@@ -211,6 +211,12 @@
       "encoding": "gzip",
       "count": 20,
       "source": "Dušan Vuksan, ed., Spomenica Petra II Petrovića Njegoša Vladike Rada, Cetinje 1926, letters XLIV–LXV (selected), facsimile-transcribed."
+    },
+    {
+      "path": "data/batches/njegos-1926-004.json.gz",
+      "encoding": "gzip",
+      "count": 17,
+      "source": "Dušan Vuksan, ed., Spomenica Petra II Petrovića Njegoša Vladike Rada, Cetinje 1926, letters LXVII–LXXXIV (selected), facsimile-transcribed."
     }
   ],
   "translations": [
