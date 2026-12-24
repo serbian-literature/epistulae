@@ -14,3 +14,5 @@
 .page-title:not(.profile-title){align-items:center}.page-title:not(.profile-title)>div:first-child{flex:1}
 .author-card .portrait.placeholder span{font-size:3.2rem;opacity:.75}
 @media(max-width:600px){.page-title:not(.profile-title)::after{display:none}}
+.hero-art{width:max-content;max-width:100%;display:table}.hero-art figcaption{display:table-caption;caption-side:bottom;max-width:310px;text-align:left}.hero-art img{max-height:350px;margin:0}.hero-row{padding-bottom:1.4rem}.stat{padding:10px 16px}.hero-row .hero{padding:1.7rem 0}.hero-row .hero h1{font-size:clamp(4.2rem,9.2vw,7rem)}
+@media(max-width:560px){.hero-row .hero h1{font-size:clamp(3.4rem,11vw,5.5rem)}.hero-art img{max-height:245px}.hero-art figcaption{max-width:220px}.hero-art{justify-self:center}}
