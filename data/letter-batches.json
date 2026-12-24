@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "count": 2165,
+  "version": 11,
+  "count": 2200,
   "batches": [
     {
       "path": "data/letters.json",
@@ -73,6 +73,21 @@
       "encoding": "gzip",
       "count": 81,
       "source": "Vukova prepiska I–III, body datelines and signatures"
+    },
+    {
+      "path": "data/letters-vuk-123-institutions.json.gz",
+      "encoding": "gzip",
+      "count": 35,
+      "source": "Vukova prepiska I and III, independently attributed family and institutional correspondence"
+    }
+  ],
+  "translations": [
+    {
+      "path": "data/translations-v11.json",
+      "count": 35,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ]
 }
