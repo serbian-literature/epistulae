@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "count": 2569,
   "batches": [
     {
@@ -342,6 +342,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-v24.json",
+      "count": 15,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -388,6 +395,11 @@
     {
       "path": "data/vuk-v23-source-patches.json",
       "count": 2,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-v24-source-patches.json",
+      "count": 4,
       "validation": "old_source_sha256"
     }
   ],
