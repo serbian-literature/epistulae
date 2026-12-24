@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "count": 2353,
+  "version": 16,
+  "count": 2470,
   "batches": [
     {
       "path": "data/letters.json",
@@ -103,6 +103,36 @@
       "count": 38,
       "encoding": "gzip",
       "source": "Vukova prepiska V–VI, individually attributed merchant and family correspondence; section CCCIV recovered"
+    },
+    {
+      "path": "data/letters-vuk-4567-recovered20.json.gz",
+      "count": 20,
+      "encoding": "gzip",
+      "source": "Vukova prepiska IV–VII: 17 benign-keyword recoveries and 3 directly recovered numbered facsimile letters"
+    },
+    {
+      "path": "data/letters-vuk-bodypass-v4.json.gz",
+      "count": 38,
+      "encoding": "gzip",
+      "source": "Vukova prepiska 4, direct printed section and numbered boundary recovery reviewed for source attribution"
+    },
+    {
+      "path": "data/letters-vuk-bodypass-v5.json.gz",
+      "count": 32,
+      "encoding": "gzip",
+      "source": "Vukova prepiska 5, direct printed section and numbered boundary recovery reviewed for source attribution"
+    },
+    {
+      "path": "data/letters-vuk-bodypass-v6.json.gz",
+      "count": 18,
+      "encoding": "gzip",
+      "source": "Vukova prepiska 6, direct printed section and numbered boundary recovery reviewed for source attribution"
+    },
+    {
+      "path": "data/letters-vuk-bodypass-v7.json.gz",
+      "count": 9,
+      "encoding": "gzip",
+      "source": "Vukova prepiska 7, direct printed section and numbered boundary recovery reviewed for source attribution"
     }
   ],
   "translations": [
@@ -196,6 +226,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-cohort30.json",
+      "count": 30,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -207,6 +244,11 @@
     {
       "path": "data/vuk-123-source-patches-b03.json",
       "count": 2,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-4567-v16-source-patches.json",
+      "count": 6,
       "validation": "old_source_sha256"
     }
   ],

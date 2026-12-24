@@ -1,0 +1,91 @@
+[
+  {
+    "id": "vuk-prepiska-v6-s303-n003",
+    "old_source_sha256": "916584bc79ebccb4f2024e360214d95f0d9395d2d05de724c7fae985bc257599",
+    "changes": {
+      "text_original": null,
+      "text_sr": "Высокопочитаемый мой Г. Ваче и Пріптелю\nЗдравствуйте Хр-тосъ воскресе!\n\nВидећи спрешно изъ вашегъ писма и 2 Априліа овогодишнѣгъ преко Г. Вука Вечевича за изради часословаца. По\nпріатію ове книге, одма съ приликомъ изъ Будве шилѣмъ\n85 (осамдесет и петъ) florin y Tpiemће Г. Владисавлѣвичу.\nСпѣшимъ зато небили васъ ово у Бечь затекло, да исте што\nскоріе вама пошалѣ. Препоручуемъ за све да гледате као за\nсебе. - Простите еръ упреши пишемъ немамъ времена вамъ\nобширніе за овай часъ писати. Али примићете по пошти скоро\nговор желанію вашему повланъ 一. Поздравлимъ сво вашу\nпочтенородну фамілію. Поздравлю васъ мои супруга Анђелина.\nвъ прочемъ будите здравъ и добръ, из свегь срдца жели\nвъ Бодвѣ. 22. Априліа 1846.\nвашъ усердний\nПриштель и слуга\nМарко Ћеловићъ\n\n[Споља]: Signor\nSig. Wuk St. Karadzich\nLandstrasse №362.\na Vienna.\n\n[Ориг. у арх. С. К. Академије бр. 4359]",
+      "language": "sr",
+      "source_language": "sr"
+    },
+    "evidence": "Printed p.435 is a Serbian letter signed by Marko Ćelović; the adjacent German letter has been separately recovered.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%206%20%281912%29.pdf#page=463"
+  },
+  {
+    "id": "vuk-prepiska-v5-s139-n001",
+    "old_source_sha256": "3c77972a7847faba608637530258c0c58fbceaf404ac7d91baff2a478a1c368d",
+    "changes": {
+      "sender_id": "ludwig-therese-von-jakob",
+      "sender_name_sr": "Лудвиг Хајнрих фон Јакоб и Тереза фон Јакоб (Талфј)",
+      "sender_name_en": "Ludwig Heinrich von Jakob and Therese von Jakob (Talvj)",
+      "co_sender_ids": [
+        "ludwig-heinrich-von-jakob",
+        "therese-von-jakob-talvj"
+      ],
+      "co_sender_names_sr": [
+        "Лудвиг Хајнрих фон Јакоб",
+        "Тереза фон Јакоб (Талфј)"
+      ],
+      "co_sender_names_en": [
+        "Ludwig Heinrich von Jakob",
+        "Therese von Jakob (Talvj)"
+      ],
+      "title": "Писмо: Лудвиг Хајнрих фон Јакоб и Тереза фон Јакоб (Талфј) → Вук Стефановић Караџић"
+    },
+    "evidence": "Two signatures in this joint letter, first father von Jakob, then Therese. Father identified by Neue Deutsche Biographie https://www.deutsche-biographie.de/sfz53300.html?language=de",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%205%20%281910%29.pdf#page=53"
+  },
+  {
+    "id": "vuk-prepiska-v4-s109-n001",
+    "old_source_sha256": "6fea835425aca39c5a9d3fa559207db5236fe9487025520057dbfb35adedbab3",
+    "changes": {
+      "printed_pages": [
+        "214"
+      ]
+    },
+    "evidence": "Printed p.214 contains whole letter and archival note; p.215 starts letter 2.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%204%20%281909%29.pdf#page=248"
+  },
+  {
+    "id": "njegos-18341116-karadzic",
+    "old_source_sha256": "4bd50aebc1db4669c36621fdb6221962cd78695894c654c5c0a46107be560dac",
+    "changes": {
+      "additional_sources": [
+        {
+          "title_sr": "Вукова преписка, књ. VI (1912), одељак CCLXXX, писмо 7",
+          "title_en": "Vuk Correspondence, vol. VI (1912), section CCLXXX, letter 7",
+          "url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%206%20%281912%29.pdf#page=391"
+        }
+      ]
+    },
+    "evidence": "Same sender, recipient, written date and text witness checked by direct comparison with existing letter.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%206%20%281912%29.pdf#page=391"
+  },
+  {
+    "id": "njegos-18360207-karadzic",
+    "old_source_sha256": "0a1e84b64b667dd6e85619261eda94c777909f923ba31859391fa872ca2134da",
+    "changes": {
+      "additional_sources": [
+        {
+          "title_sr": "Вукова преписка, књ. VI (1912), одељак CCLXXX, писмо 8",
+          "title_en": "Vuk Correspondence, vol. VI (1912), section CCLXXX, letter 8",
+          "url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%206%20%281912%29.pdf#page=392"
+        }
+      ]
+    },
+    "evidence": "Same sender, recipient, written date and text witness checked by direct comparison with existing letter.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%206%20%281912%29.pdf#page=392"
+  },
+  {
+    "id": "vuk-prepiska-v5-s173-n002",
+    "old_source_sha256": "e1a00d731c6cc04c584d18986bbfd268cd5576fe6c4e0b050980008b57795457",
+    "changes": {
+      "sender_id": "gligorije-vozarevic",
+      "sender_name_sr": "Глигорије Возаровић",
+      "sender_name_en": "Gligorije Vozarović",
+      "title": "Писмо: Глигорије Возаровић → Вук Стефановић Караџић"
+    },
+    "evidence": "Explicit signature Глигорие Возаровичь establishes exact identity; other signed letters and historical portrait agree.",
+    "facsimile_url": "https://archive.org/download/vukova-prepiska-1-7/%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%205%20%281910%29.pdf#page=407"
+  }
+]
