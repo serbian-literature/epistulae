@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "count": 2471,
+  "version": 20,
+  "count": 2488,
   "batches": [
     {
       "path": "data/letters.json",
@@ -139,6 +139,12 @@
       "encoding": "json",
       "count": 1,
       "source": "Vukova prepiska vol. V (1910), printed p.577, separately verified letter"
+    },
+    {
+      "path": "data/vuk-4567-single-reviewed17.json",
+      "encoding": "json",
+      "count": 17,
+      "source": "Vukova prepiska vol. V–VII, independently recovered standalone historical letters and complete witnesses"
     }
   ],
   "translations": [
@@ -257,6 +263,13 @@
     {
       "path": "data/translations-vuk-bodypass-next3.json",
       "count": 16,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-bodypass-next4.json",
+      "count": 13,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
