@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "count": 2237,
+  "version": 15,
+  "count": 2353,
   "batches": [
     {
       "path": "data/letters.json",
@@ -85,6 +85,24 @@
       "encoding": "gzip",
       "count": 37,
       "source": "Vukova prepiska I–III, recovered written dates and explicit printed partial date ranges"
+    },
+    {
+      "path": "data/letters-vuk-4567-recovered38.json.gz",
+      "count": 38,
+      "encoding": "gzip",
+      "source": "Vukova prepiska IV–VII, recovered archival notes and terminal signatures"
+    },
+    {
+      "path": "data/letters-vuk-milovuk40.json.gz",
+      "count": 40,
+      "encoding": "gzip",
+      "source": "Vukova prepiska IV, individually attributed merchant and family correspondence"
+    },
+    {
+      "path": "data/letters-vuk-4567-groups38.json.gz",
+      "count": 38,
+      "encoding": "gzip",
+      "source": "Vukova prepiska V–VI, individually attributed merchant and family correspondence; section CCCIV recovered"
     }
   ],
   "translations": [
@@ -168,6 +186,13 @@
     {
       "path": "data/translations-dositej-final-root3.json",
       "count": 3,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-recovered38-a.json",
+      "count": 10,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
