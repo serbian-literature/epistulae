@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "count": 2490,
   "batches": [
     {
@@ -286,6 +286,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-sterija-prosody.json",
+      "count": 2,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -322,6 +329,11 @@
     {
       "path": "data/vuk-v21-source-patches.json",
       "count": 6,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-sterija-prosody-patches.json",
+      "count": 2,
       "validation": "old_source_sha256"
     }
   ],
