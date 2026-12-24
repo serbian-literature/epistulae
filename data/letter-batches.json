@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "count": 857,
+  "version": 9,
+  "count": 1029,
   "batches": [
     {
       "path": "data/letters.json",
@@ -31,6 +31,12 @@
       "encoding": "gzip",
       "count": 259,
       "source": "1909 Vukova prepiska III"
+    },
+    {
+      "path": "data/letters-vuk-123-recovery.json.gz",
+      "encoding": "gzip",
+      "count": 172,
+      "source": "Individually recovered Vuk correspondence, volumes I–III"
     }
   ]
 }
