@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "count": 1029,
+  "version": 10,
+  "count": 2165,
   "batches": [
     {
       "path": "data/letters.json",
@@ -37,6 +37,42 @@
       "encoding": "gzip",
       "count": 172,
       "source": "Individually recovered Vuk correspondence, volumes I–III"
+    },
+    {
+      "path": "data/letters-vuk-4.json.gz",
+      "encoding": "gzip",
+      "count": 269,
+      "source": "Vukova prepiska, verified printed letter boundaries"
+    },
+    {
+      "path": "data/letters-vuk-5.json.gz",
+      "encoding": "gzip",
+      "count": 291,
+      "source": "Vukova prepiska, verified printed letter boundaries"
+    },
+    {
+      "path": "data/letters-vuk-6.json.gz",
+      "encoding": "gzip",
+      "count": 201,
+      "source": "Vukova prepiska, verified printed letter boundaries"
+    },
+    {
+      "path": "data/letters-vuk-7.json.gz",
+      "encoding": "gzip",
+      "count": 105,
+      "source": "Vukova prepiska, verified printed letter boundaries"
+    },
+    {
+      "path": "data/letters-vuk-123-recovery-2.json.gz",
+      "encoding": "gzip",
+      "count": 189,
+      "source": "Vukova prepiska, verified printed letter boundaries"
+    },
+    {
+      "path": "data/letters-vuk-123-bodyonly.json.gz",
+      "encoding": "gzip",
+      "count": 81,
+      "source": "Vukova prepiska I–III, body datelines and signatures"
     }
   ]
 }
