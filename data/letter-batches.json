@@ -1,0 +1,36 @@
+{
+  "version": 8,
+  "count": 857,
+  "batches": [
+    {
+      "path": "data/letters.json",
+      "encoding": "json",
+      "count": 56,
+      "source": "Individually verified pilot, including 11 Dositej letters"
+    },
+    {
+      "path": "data/letters-dositej-1899.json.gz",
+      "encoding": "gzip",
+      "count": 68,
+      "source": "1899 SKZ Dositej edition, remaining source-letter witnesses; one surviving fragment"
+    },
+    {
+      "path": "data/letters-vuk-1.json.gz",
+      "encoding": "gzip",
+      "count": 247,
+      "source": "1907 Vukova prepiska I"
+    },
+    {
+      "path": "data/letters-vuk-2.json.gz",
+      "encoding": "gzip",
+      "count": 227,
+      "source": "1908 Vukova prepiska II"
+    },
+    {
+      "path": "data/letters-vuk-3.json.gz",
+      "encoding": "gzip",
+      "count": 259,
+      "source": "1909 Vukova prepiska III"
+    }
+  ]
+}
