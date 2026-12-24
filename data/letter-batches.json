@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "count": 2470,
+  "version": 18,
+  "count": 2471,
   "batches": [
     {
       "path": "data/letters.json",
@@ -133,6 +133,12 @@
       "count": 9,
       "encoding": "gzip",
       "source": "Vukova prepiska 7, direct printed section and numbered boundary recovery reviewed for source attribution"
+    },
+    {
+      "path": "data/vuk-v5-paunkovic.json",
+      "encoding": "json",
+      "count": 1,
+      "source": "Vukova prepiska vol. V (1910), printed p.577, separately verified letter"
     }
   ],
   "translations": [
@@ -240,6 +246,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-bodypass-next2.json",
+      "count": 19,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -260,6 +273,11 @@
     },
     {
       "path": "data/vuk-bodypass-v17-source-patch.json",
+      "count": 1,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-bodypass-v18-split-patch.json",
       "count": 1,
       "validation": "old_source_sha256"
     }
