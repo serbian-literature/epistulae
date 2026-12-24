@@ -16,3 +16,22 @@
 @media(max-width:600px){.page-title:not(.profile-title)::after{display:none}}
 .hero-art{width:max-content;max-width:100%;display:table}.hero-art figcaption{display:table-caption;caption-side:bottom;max-width:310px;text-align:left}.hero-art img{max-height:350px;margin:0}.hero-row{padding-bottom:1.4rem}.stat{padding:10px 16px}.hero-row .hero{padding:1.7rem 0}.hero-row .hero h1{font-size:clamp(4.2rem,9.2vw,7rem)}
 @media(max-width:560px){.hero-row .hero h1{font-size:clamp(3.4rem,11vw,5.5rem)}.hero-art img{max-height:245px}.hero-art figcaption{max-width:220px}.hero-art{justify-self:center}}
+/* Full-width card portraits: clear the legacy 100px thumbnail sizing. */
+.people-grid .author-card>.portrait{width:100%;height:auto;min-height:0;max-width:none;aspect-ratio:4/3;align-self:stretch;border:0;border-bottom:1px solid var(--line);border-radius:0;position:relative}
+.people-grid .author-card>.portrait img{width:100%;height:100%;max-width:none;position:absolute;inset:0;display:block;object-fit:cover}
+.people-grid .author-card .meta{font-size:12px;line-height:1.55}
+.people-more{text-align:center;margin:-.6rem 0 1.5rem}
+/* Screen-space marker layer: independent of geographic zoom and browser SVG stroke scaling. */
+.visual .map-overlay{position:absolute;inset:0;min-height:0;height:100%;width:100%;pointer-events:none;overflow:hidden;touch-action:none;user-select:none;z-index:1;background:none}
+.map-overlay .map-marker{pointer-events:auto;cursor:pointer;outline:none;-webkit-tap-highlight-color:transparent}
+.map-overlay .map-hit{fill:#fff;opacity:0;stroke:none;pointer-events:all}
+.map-overlay .mapdot{fill:var(--plum);stroke:#fffaf5;stroke-width:1.5;vector-effect:none;pointer-events:none}
+.map-overlay .mapdot.inferred{fill:#c6a9b6;stroke:var(--deep);stroke-dasharray:3 2}
+.map-overlay .mapdot.selected,.map-overlay .map-marker:focus-visible .mapdot{fill:var(--plum);stroke:#fffaf5;stroke-width:2.4}
+.map-overlay text{font-family:Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#fffdf8;stroke-width:3;stroke-linejoin:round;pointer-events:none}
+.map-controls{z-index:2}
+.network-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;margin-bottom:12px}.network-controls label{font:600 12px/1.4 Arial,sans-serif;color:var(--muted)}.network-controls select{display:block;margin-top:4px}.focus-summary{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 16px;background:var(--soft);border:1px solid var(--line);border-radius:5px}.focus-summary a{font:600 1.5rem/1.1 Cormorant,Georgia,serif}.focus-summary span{font:12px/1.5 Arial,sans-serif;color:var(--muted)}
+.network-diagram{border:1px solid var(--line);border-top:none;border-radius:0 0 5px 5px;background:var(--ivory);overflow:hidden}.network-diagram .clean-graph{width:100%;height:auto;display:block;min-height:270px;max-height:465px}.clean-graph .edge{fill:none;stroke:#a78b9b;stroke-opacity:.8}.clean-graph .edge-label{font-size:11px;fill:var(--muted)}.clean-graph .node{fill:var(--plum)}.clean-graph .center-number{fill:white;stroke:none;font-weight:700;font-size:15px}
+.relations-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;margin-top:12px}.relation-row{padding:9px 10px;border:1px solid var(--line);border-radius:4px;display:grid;grid-template-columns:minmax(0,1fr) 60px auto;gap:5px 8px;align-items:center;background:var(--ivory);font:13px/1.35 Arial,sans-serif}.relation-row a{font-weight:600;color:var(--deep)}.relation-row small{grid-column:1/-1;color:var(--muted);font-size:11px}.relation-row button{font-size:12px;padding:5px 6px}.relation-bar{height:5px;background:#e4d9e1;display:block;border-radius:8px;overflow:hidden}.relation-bar>span{display:block;height:100%;background:var(--plum);border-radius:8px}.network-pagination{margin:12px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}.network-pagination span{font-size:12px;color:var(--muted)}
+@media(max-width:700px){.network-diagram{display:none}.relations-list{grid-template-columns:1fr}.network-controls{grid-template-columns:1fr;gap:8px}.relation-row{grid-template-columns:minmax(0,1fr) 55px auto}.focus-summary{padding:12px;flex-direction:column;align-items:flex-start;gap:6px}}
+@media(max-width:560px){.people-grid .author-card>.portrait{aspect-ratio:5/4}.people-grid .author-card .meta{font-size:11px}}
