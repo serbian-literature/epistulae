@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "count": 2490,
+  "version": 23,
+  "count": 2569,
   "batches": [
     {
       "path": "data/letters.json",
@@ -151,6 +151,48 @@
       "encoding": "json",
       "count": 2,
       "source": "Vukova prepiska V, CLXXII nos.1–2, pp.358–360, exact printed source"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-01.json.gz",
+      "encoding": "gzip",
+      "count": 12,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-02.json.gz",
+      "encoding": "gzip",
+      "count": 12,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-03.json.gz",
+      "encoding": "gzip",
+      "count": 12,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-04.json.gz",
+      "encoding": "gzip",
+      "count": 12,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-05.json.gz",
+      "encoding": "gzip",
+      "count": 12,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-06.json.gz",
+      "encoding": "gzip",
+      "count": 12,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
+    },
+    {
+      "path": "data/vuk-4567-direction-reviewed-07.json.gz",
+      "encoding": "gzip",
+      "count": 7,
+      "source": "Vukova prepiska IV–VII, full numbered letters recovered from exact printed signatures and dates"
     }
   ],
   "translations": [
@@ -293,6 +335,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-v23.json",
+      "count": 11,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -333,6 +382,11 @@
     },
     {
       "path": "data/vuk-sterija-prosody-patches.json",
+      "count": 2,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-v23-source-patches.json",
       "count": 2,
       "validation": "old_source_sha256"
     }
