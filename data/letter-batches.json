@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "count": 2237,
   "batches": [
     {
@@ -147,6 +147,27 @@
     {
       "path": "data/translations-vuk-grimm-grammar.json",
       "count": 2,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-agent9.json",
+      "count": 9,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-agent7.json",
+      "count": 7,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-dositej-final-root3.json",
+      "count": 3,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
