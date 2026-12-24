@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "count": 2488,
+  "version": 21,
+  "count": 2490,
   "batches": [
     {
       "path": "data/letters.json",
@@ -145,6 +145,12 @@
       "encoding": "json",
       "count": 17,
       "source": "Vukova prepiska vol. V–VII, independently recovered standalone historical letters and complete witnesses"
+    },
+    {
+      "path": "data/vuk-sterija-new2.json",
+      "encoding": "json",
+      "count": 2,
+      "source": "Vukova prepiska V, CLXXII nos.1–2, pp.358–360, exact printed source"
     }
   ],
   "translations": [
@@ -273,6 +279,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-v21.json",
+      "count": 12,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -304,6 +317,11 @@
     {
       "path": "data/vuk-bodypass-v19-language-patch.json",
       "count": 2,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-v21-source-patches.json",
+      "count": 6,
       "validation": "old_source_sha256"
     }
   ],
