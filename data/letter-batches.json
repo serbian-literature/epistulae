@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "count": 2471,
   "batches": [
     {
@@ -253,6 +253,13 @@
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-bodypass-next3.json",
+      "count": 16,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
     }
   ],
   "source_patches": [
@@ -279,6 +286,11 @@
     {
       "path": "data/vuk-bodypass-v18-split-patch.json",
       "count": 1,
+      "validation": "old_source_sha256"
+    },
+    {
+      "path": "data/vuk-bodypass-v19-language-patch.json",
+      "count": 2,
       "validation": "old_source_sha256"
     }
   ],
