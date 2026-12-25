@@ -81,3 +81,42 @@ header .mast .brand{display:inline-flex;align-items:center;gap:8px;white-space:n
 @media(max-width:700px){.global-network-svg{height:490px}.global-summary{font-size:13px}.global-controls{gap:7px}.global-controls label{min-width:100%}.network-mode{width:100%;gap:6px}.global-zoom-controls{right:7px;top:7px}.global-zoom-controls button{min-width:33px;min-height:33px}.global-network-svg.deep-zoom .global-label{font-size:13px}}
 
 .global-label{font-size:22px;stroke-width:5px}.global-network-svg.zoomed .global-label{font-size:16px;stroke-width:3.5px}.global-network-svg.deep-zoom .global-label{font-size:12px;stroke-width:2.5px}
+
+.project-intro{scroll-margin-top:6rem}
+.project-intro.reading-both{display:block}
+.project-intro .sample-note,.project-intro .sample-split{display:inline;padding:0;min-height:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;text-decoration:underline dotted;text-underline-offset:.22em;cursor:pointer}
+.project-intro .sample-split{text-decoration-style:solid;color:var(--accent2,#774433)}
+.sample-tip{position:fixed;z-index:60;width:min(310px,calc(100vw - 24px));padding:16px;box-sizing:border-box;background:#274638;color:#fffdf7;box-shadow:0 6px 20px #0003;border-radius:7px;font:1rem/1.55 Georgia,serif}
+.sample-back{display:block;margin:0 0 1rem auto;padding:.65rem 1rem;background:transparent;color:inherit;border:1px solid currentColor;border-radius:6px;cursor:pointer}
+.parallel-description{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line,#d6cfc3);border-radius:8px;font:1.07rem/1.7 Lora,Georgia,serif}
+.parallel-description section{padding:clamp(.6rem,2vw,2rem);overflow-wrap:anywhere;min-width:0}
+.parallel-description section+section{border-left:1px solid var(--line,#d6cfc3)}
+.parallel-description h2{font-size:1.2rem}
+@media(max-width:650px){.parallel-description{font-size:.92rem}.sample-tip{inset:auto 12px 14px!important;width:auto;max-height:50dvh;overflow:auto}}
+
+.bib-tools,.boundary-key{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:1.2rem 0;font-size:.92rem}
+.bib-tools strong{margin-right:auto}.bib-tools button{min-height:40px;padding:7px 16px}
+.boundary-key label{display:flex;align-items:center;gap:.5rem;font-weight:bold}
+.boundary-key input{width:18px;height:18px;accent-color:var(--plum)}
+.boundary-key span:before{content:"";display:inline-block;width:24px;border-top:2px solid currentColor;vertical-align:middle;margin-right:6px}
+.boundary-key .earlier:before,.boundary-key .prior:before{border-top-style:dashed}
+.boundary-key:has(input:not(:checked)) span{opacity:.42}
+.borders .regional,.boundary-key .regional{color:#59524e;stroke:currentColor}
+.borders .earlier,.boundary-key .earlier{color:#76576c;stroke:currentColor}
+.borders .serbia,.boundary-key .serbia{color:#11574e;stroke:currentColor}
+.borders .prior,.boundary-key .prior{color:#a14329;stroke:currentColor}
+.borders path{stroke-width:1;opacity:.68}
+.borders .earlier{stroke-dasharray:4 5;opacity:.5}
+.borders .serbia,.borders .prior{stroke-width:1.8;opacity:.92}
+.borders .prior{stroke-dasharray:4 3}
+.map-note a,.ep-about a{color:var(--plum);overflow-wrap:anywhere}
+.ep-about{padding-top:1.4rem}
+.ep-about .project-intro:not(.reading-both){display:grid;grid-template-columns:minmax(0,1.5fr) minmax(200px,.75fr);gap:clamp(2rem,5vw,5rem)}
+.ep-about .project-description,.ep-about .panel p{font:1.06rem/1.7 Lora,Georgia,serif}
+.ep-about .project-description p:first-child{margin-top:0}
+.ep-about-art{margin:0 auto;max-width:350px}.ep-about-art img{display:block;max-width:100%;max-height:390px;margin:auto;border-radius:7px}
+.ep-about-art figcaption{font-size:.82rem;margin-top:.6rem}
+.ep-about .panel{padding:clamp(16px,3vw,36px);margin-top:2rem}
+.ep-about .panel h2{margin-top:0}
+.term-card{overflow-wrap:anywhere}.term-snippet p{font:1.05rem/1.65 Lora,Georgia,serif}
+@media(max-width:680px){.ep-about .project-intro:not(.reading-both){grid-template-columns:1fr;gap:1rem}.bib-tools strong{flex-basis:100%}.bib-tools{gap:8px}.bib-tools button{flex:1}.boundary-key span{font-size:.82rem}}

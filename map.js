@@ -4,6 +4,12 @@
  const project=(lat,lon)=>[(Number(lon)+180)*3,(90-Number(lat))*3];
  function mount(node,land,points,options={}){
    node.innerHTML='';node.className='visual';const svg=E('svg',{class:'map-svg',role:'group','aria-label':options.label||'Interactive map',tabindex:0});node.append(svg);const width=land?.width||1080,height=land?.height||540;svg.append(E('rect',{width,height,fill:'#e2e8e7'}));const bg=E('g');svg.append(bg);for(const d of land?.land||[])bg.append(E('path',{d,class:'land'}));
+   if(options.borders?.length){
+    const borders=E('g',{class:'borders','pointer-events':'none'});
+    if(!options.showBorders)borders.style.display='none';
+    for(const layer of options.borders)borders.append(E('path',{class:layer.kind,d:layer.d,fill:'none','vector-effect':'non-scaling-stroke'}));
+    svg.append(borders);
+   }
    const coords=points.map(p=>({...p,xy:project(p.lat,p.lon)})).filter(p=>Number.isFinite(p.xy[0])&&Number.isFinite(p.xy[1]));const lineLayer=E('g');svg.append(lineLayer);
    for(const a of options.arcs||[]){const x=project(a.lat,a.lon),y=project(a.to_lat,a.to_lon);const dx=y[0]-x[0],dy=y[1]-x[1];if(![...x,...y].every(Number.isFinite))continue;let d=a.route?'M'+x.join(',')+' L'+y.join(','):'M'+x.join(',')+' Q'+((x[0]+y[0])/2-dy*.18)+','+((x[1]+y[1])/2+dx*.18)+' '+y.join(',');const path=E('path',{d,class:a.route?'route':'flow','stroke-width':a.route?1.6:Math.min(5,1+Math.sqrt(a.count||1))});if(!a.route){path.setAttribute('marker-end','url(#ep-arrow)')}lineLayer.append(path)}
    const defs=E('defs'),arrow=E('marker',{id:'ep-arrow',viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:6,markerHeight:6,orient:'auto-start-reverse'});arrow.append(E('path',{d:'M0,0 L10,5 L0,10 Z',fill:'#704e65'}));defs.append(arrow);svg.append(defs);
