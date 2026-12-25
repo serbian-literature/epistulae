@@ -120,3 +120,103 @@ header .mast .brand{display:inline-flex;align-items:center;gap:8px;white-space:n
 .ep-about .panel h2{margin-top:0}
 .term-card{overflow-wrap:anywhere}.term-snippet p{font:1.05rem/1.65 Lora,Georgia,serif}
 @media(max-width:680px){.ep-about .project-intro:not(.reading-both){grid-template-columns:1fr;gap:1rem}.bib-tools strong{flex-basis:100%}.bib-tools{gap:8px}.bib-tools button{flex:1}.boundary-key span{font-size:.82rem}}
+
+/* Full-text search: the original public-domain portrait is presented uncropped. */
+.ep-search .search-intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(13rem,0.7fr);gap:clamp(1.5rem,4vw,4rem);align-items:start;padding-bottom:2rem;border-bottom:1px solid var(--line,#d9cfd1)}
+.ep-search .search-intro h1{margin-top:.4em}
+.search-eyebrow{font-size:.8rem;letter-spacing:.1em;color:var(--muted,#64665e);font-weight:600}
+.search-description{max-width:40rem}
+.search-art{margin:0;max-width:22rem;justify-self:center;width:100%}
+.search-art img{width:100%;height:auto;display:block;object-fit:contain;box-shadow:0 .6rem 1.5rem #30463734;border-radius:2px}
+.search-art figcaption{font-size:.82rem;line-height:1.4;margin-top:.7rem;color:var(--muted,#64665e)}
+.full-search-form{margin-top:1.5rem}
+.full-search-form>label,.search-filters label,.search-export-controls label{font-weight:600;font-size:.9rem;display:block}
+.full-search-input{display:flex;gap:.4rem;margin:.4rem 0 .8rem}
+.full-search-input input,.search-filters select,.search-export-controls select{font:inherit;min-width:0;padding:.7rem .8rem;border:1px solid var(--line,#c9c1b4);background:#fffdf8;color:#362c2c;border-radius:3px}
+.full-search-input input{flex:1;width:100%}
+.search-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.8rem}
+.search-filters select,.search-export-controls select{display:block;width:100%;margin-top:.3rem}
+.search-primary,.search-secondary{font:inherit;white-space:nowrap;border:1px solid #704e65;border-radius:3px;padding:.63rem .88rem;cursor:pointer}
+.search-primary{background:#704e65;color:#fffdf8}
+.search-secondary{background:#f8f5ee;color:#4d3445}
+.search-secondary:hover,.search-primary:hover{filter:brightness(.95)}
+.search-secondary:disabled{opacity:.45;cursor:not-allowed}
+.search-hint,.search-export-help,#export-count{font-size:.85rem;color:var(--muted,#64665e);line-height:1.4}
+.search-progress-line{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.search-progress-line p{margin:0}
+.search-export-panel{background:#f2eee69e;border:1px solid var(--line,#d9cfd1);border-radius:4px;padding:1rem 1.2rem;margin:.5rem 0 1.5rem}
+.search-export-panel h2{font-size:1.25rem;margin:.1rem 0 .8rem}
+.search-export-controls{display:flex;gap:1rem;align-items:end;flex-wrap:wrap}
+.search-export-controls>label{flex:1 1 13rem;max-width:19rem}
+.search-export-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+.search-selectbar{padding:.65rem 0;border-bottom:1px solid var(--line,#d9cfd1)}
+.search-selectbar input,.search-check input{accent-color:#704e65;width:1rem;height:1rem;cursor:pointer}
+.search-result{padding:1rem 0;border-bottom:1px solid var(--line,#d9cfd1)}
+.search-result-heading{display:flex;align-items:flex-start;gap:.7rem}
+.search-result-heading h3{font-size:1.2rem;margin:0}
+.search-result-heading p{font-size:.85rem;color:var(--muted,#64665e);margin:.2rem 0 .4rem}
+.search-match-type{font-size:.8rem;color:var(--muted,#64665e);margin:.3rem 0}
+.search-hit-language h4{font-size:.8rem;margin:.55rem 0 .2rem;text-transform:none;color:var(--muted,#64665e)}
+.search-hit{display:block;margin:.3rem 0 .55rem;padding:.6rem .9rem;background:#fffdf8;border-left:2px solid #96758c;line-height:1.52;text-decoration:none;overflow-wrap:anywhere;color:inherit}
+.search-hit:hover{background:#f1e9ee}
+.search-hit mark{background:#f1e9ee;color:#362c2c;font-weight:600;border-radius:2px;padding:.05em 0}
+.search-hit-arrow{font-size:.8em;color:var(--muted,#64665e)}
+.search-empty{padding:1.4rem 0;color:var(--muted,#64665e)}
+[data-search-more]{margin:1rem auto;display:block}
+@media(max-width:720px){
+ .ep-search .search-intro{grid-template-columns:1fr;gap:1rem}
+ .search-art{max-width:13rem;justify-self:start;display:grid;grid-template-columns:1fr;gap:.3rem}
+ .full-search-input{flex-wrap:wrap}
+ .full-search-input input{flex:1 1 11rem}
+ .search-filters{grid-template-columns:1fr}
+ .search-export-panel{padding:.9rem}
+}
+
+.search-export-panel{background:#f4f0e7;border-color:#d9cfd1}.search-hit{background:#fffdf8;border-left-color:#96758c}.search-hit:hover{background:#f6f0f4}.search-primary{background:#704e65;color:#fffdf8}.search-secondary{background:#fffdf8;color:#4d3445}.search-hit mark{background:#f1e9ee;color:#362c2c}
+
+/* Shared reading and search layouts. */
+#page.template-wrap{width:min(90%,1190px);padding:0;margin:auto}
+.ep-template{padding:37px 0 90px;min-height:75vh;font:1rem/1.55 Lora,Georgia,serif;--muted:#695c62}
+.ep-template h1{font-size:clamp(2.3rem,4vw,4rem);line-height:1.12;margin:22px 0 14px}
+.ep-template h2{font-size:1.85rem;line-height:1.2}
+.ep-template h3{font-size:1.4rem}
+.ep-search .search-export-panel h2{font:600 1.25rem/1.4 Lora,Georgia,serif}
+.ep-search .search-result-heading h3{font:600 1.2rem/1.35 Lora,Georgia,serif}
+.ep-search .search-art{display:block;min-width:0}
+.ep-search .search-art img{max-height:none;border:0}
+.ep-search .search-intro>div,.search-filters label{min-width:0}
+.ep-search .search-filters select{min-width:0;text-overflow:ellipsis}
+.ep-search .search-export-buttons button,.ep-search .search-primary{line-height:1.5}
+.ep-search .search-progress-line{flex-wrap:wrap}
+.ep-search .search-result-heading h3 a:hover,.ep-template figcaption a,.ep-about a{text-decoration:underline;text-underline-offset:.18em;color:var(--plum)}
+.ep-about .project-intro:not(.reading-both){display:grid;grid-template-columns:minmax(0,1.75fr) minmax(220px,.75fr);gap:clamp(20px,4vw,48px);align-items:start}
+.ep-about .project-description{font:1.12rem/1.78 Lora,Georgia,serif}
+.ep-about .project-description p{margin:0 0 1.3em}
+.ep-about .parallel-description{background:var(--ivory);border-radius:0}
+.ep-about .sample-back{display:block;margin:0 0 1rem auto}
+.about-art{margin:0;min-width:0;justify-self:end;max-width:330px}
+.about-art img{display:block;width:100%;height:auto;box-shadow:0 4px 15px #52344430;border:1px solid var(--line)}
+.ep-template figure figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:9px;font: .84rem/1.4 Lora,Georgia,serif;max-width:none;padding:0}
+.painting-name{font:600 1.01rem/1.35 Lora,Georgia,serif;color:var(--ink)}
+.painting-byline{font-size:.86rem;color:var(--muted)}
+.ep-about .project-data,.ep-about .design-card{position:relative;border:1px solid var(--line);padding:clamp(20px,3vw,34px);margin-top:28px;background:var(--ivory);overflow:hidden}
+.ep-about .project-data:before,.ep-about .design-card:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:url("assets/art/predic-angelina-1884.jpg") center 49%/cover}
+.ep-about .project-design:before{background-image:url("assets/art/teodorovic-dositej-1818.jpg")}
+.ep-about .project-data h2,.ep-about .design-card>h2{margin:0 0 16px}
+.collection-source-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;grid-column:1/-1}
+.collection-source-list li{border-top:1px solid var(--line);padding:12px 0;min-width:0}
+.collection-source-list a.source-link{font:600 1rem/1.45 Lora,Georgia,serif}
+.editorial{grid-column:1/-1;min-width:0}
+.ep-about .painter-group+.painter-group{border-left:1px solid var(--line);padding-left:18px}
+.type-sample{background:var(--paper);border:1px solid var(--line);padding:19px 24px}
+.type-display{font:600 clamp(2rem,5vw,4rem)/1.2 Cormorant,Georgia,serif;color:var(--deep)}
+.type-sample p{font:italic 1.3rem/1.5 Lora,Georgia,serif;margin:12px 0 0}
+@media(min-width:800px){.collection-sources.design-card{display:grid;grid-template-columns:minmax(15rem,36%) minmax(0,1fr);gap:0 clamp(2rem,4vw,4rem);align-items:start}.collection-sources>p{margin:0 0 1.5rem}}
+@media(max-width:760px){
+ #page.template-wrap{width:88%}
+ .ep-template{padding-top:24px}
+ .ep-about .project-intro:not(.reading-both),.collection-source-list,.ep-about .painting-credits{grid-template-columns:1fr}
+ .ep-about .project-description{font-size:1.07rem;line-height:1.7}
+ .about-art{justify-self:center;max-width:min(300px,100%)}
+ .ep-about .painter-group+.painter-group{border-left:none;padding:0}
+}
