@@ -1,0 +1,16 @@
+/* Shared dossier integration, Epistulae */
+.ep-ph-dossier{margin:0 0 1.25rem}
+.ep-ph-badges{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem;margin:.35rem 0}
+.ep-ph-badges .pill{margin:0;white-space:normal;font-size:.74rem;line-height:1.35;border:1px solid var(--line);background:var(--ivory);color:inherit}
+.ep-ph-filters{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:.65rem;align-items:end;margin-top:.75rem}
+.ep-ph-filters label{min-width:0;font-size:.78rem}
+.ep-ph-filters select{width:100%;max-width:100%;min-width:0}
+.ep-ph-download{margin-left:auto}
+.letter-body p[id]{scroll-margin-top:5rem}
+.ep-ph-report-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1rem 0}
+.ep-ph-report-grid>div{padding:.8rem;border:1px solid var(--line);border-radius:.3rem;background:var(--ivory)}
+.ep-ph-report-grid strong,.ep-ph-report-grid small{display:block}
+.ep-ph-report-grid strong{font-size:1.45rem;color:var(--plum)}
+.ep-ph-report pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:30rem;overflow:auto}
+@media(max-width:900px){.ep-ph-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ep-ph-filters{grid-template-columns:1fr}.ep-ph-report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ep-ph-download{margin-left:0}.ep-ph-dossier{margin-bottom:.8rem}}
