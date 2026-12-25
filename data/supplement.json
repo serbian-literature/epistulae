@@ -24,7 +24,8 @@
     "sender_name_en": "Vladko Maček",
     "recipient_id": "nikola-tesla",
     "recipient_name_sr": "Никола Тесла",
-    "recipient_name_en": "Nikola Tesla"
+    "recipient_name_en": "Nikola Tesla",
+    "rights_status": "republication-not-cleared"
   },
   {
     "id": "doc-nikola-tesla-vladko-macek-1936-05-26",
@@ -112,7 +113,8 @@
     "sender_name_en": "Ivo Andrić",
     "recipient_id": "milos-vidakovic",
     "recipient_name_sr": "Милош Видаковић",
-    "recipient_name_en": "Miloš Vidaković"
+    "recipient_name_en": "Miloš Vidaković",
+    "rights_status": "republication-not-cleared"
   },
   {
     "id": "doc-isidora-sekulic-jovan-ducic-nd",
@@ -139,7 +141,8 @@
     "sender_name_en": "Isidora Sekulić",
     "recipient_id": "jovan-ducic",
     "recipient_name_sr": "Јован Дучић",
-    "recipient_name_en": "Jovan Dučić"
+    "recipient_name_en": "Jovan Dučić",
+    "rights_status": "republication-not-cleared"
   },
   {
     "id": "doc-zivojin-misic-luja-misic-1916-06-26",
@@ -228,7 +231,8 @@
     "sender_name_en": "Kosta Dimitrijević",
     "recipient_id": "milos-crnjanski",
     "recipient_name_sr": "Милош Црњански",
-    "recipient_name_en": "Miloš Crnjanski"
+    "recipient_name_en": "Miloš Crnjanski",
+    "rights_status": "republication-not-cleared"
   },
   {
     "id": "doc-milos-crnjanski-zivojin-todorovic-1963-01-30",
@@ -257,7 +261,8 @@
     "sender_name_en": "Miloš Crnjanski",
     "recipient_id": "zivojin-todorovic",
     "recipient_name_sr": "Живојин Тодоровић",
-    "recipient_name_en": "Živojin Todorović"
+    "recipient_name_en": "Živojin Todorović",
+    "rights_status": "republication-not-cleared"
   },
   {
     "id": "doc-milos-crnjanski-zivojin-todorovic-1963-05-26",
@@ -286,7 +291,8 @@
     "sender_name_en": "Miloš Crnjanski",
     "recipient_id": "zivojin-todorovic",
     "recipient_name_sr": "Живојин Тодоровић",
-    "recipient_name_en": "Živojin Todorović"
+    "recipient_name_en": "Živojin Todorović",
+    "rights_status": "republication-not-cleared"
   },
   {
     "id": "doc-miodrag-maksimovic-milos-crnjanski-1963-06-01",
@@ -315,6 +321,7 @@
     "sender_name_en": "Miodrag Maksimović",
     "recipient_id": "milos-crnjanski",
     "recipient_name_sr": "Милош Црњански",
-    "recipient_name_en": "Miloš Crnjanski"
+    "recipient_name_en": "Miloš Crnjanski",
+    "rights_status": "republication-not-cleared"
   }
 ]

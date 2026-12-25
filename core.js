@@ -9,7 +9,7 @@
  const exact=l=>!/uncertain|inferred|approx|partial/i.test(l.date_certainty||'')&&/exact|explicit|certain|as-printed/i.test(l.date_certainty||'')&&/^\d{4}-\d{2}-\d{2}$/.test(l.date||'');
  const inferred=l=>/infer|uncertain|approx|partial|year-only|month-only/i.test(l.date_certainty||'')||(!exact(l)&&!!l.date);
  const placeInferred=l=>/infer|approx|uncertain/i.test(l.place_certainty||'');
- const searchable=l=>norm([l.title,l.sender_name_sr,l.sender_name_en,l.recipient_name_sr,l.recipient_name_en,l.place_sr,l.place_en,l.destination_sr,l.destination_en,l.date_label,l.date,l.text_sr,l.text_original,l.text_en,l.notes_sr,l.notes_en,...(l.mentions||[]).flatMap(m=>[m.name_sr,m.name_en,m.phrase])].filter(Boolean).join(' '));
+ const searchable=l=>norm([l.title,l.sender_name_sr,l.sender_name_en,l.recipient_name_sr,l.recipient_name_en,l.place_sr,l.place_en,l.destination_sr,l.destination_en,l.date_label,l.date,l.text_sr,l.text_original,l.translation_sr,l.text_en,l.notes_sr,l.notes_en,...(l.mentions||[]).flatMap(m=>[m.name_sr,m.name_en,m.phrase])].filter(Boolean).join(' '));
 
  const senders=l=>l.senders||[{id:l.sender_id,name_sr:l.sender_name_sr,name_en:l.sender_name_en}];
  const sentBy=(l,id)=>l.senders?l.senders.some(p=>p.id===id):l.sender_id===id;
