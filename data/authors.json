@@ -247,5 +247,184 @@
     "bio_sr": "Књижевник и адвокат; професор Лицеја, начелник Министарства просвете и један од оснивача ДСС. Прави члан Друштва српске словесности од 27. маја 1842.",
     "bio_en": "Writer and lawyer; professor of the Lyceum, head of the Ministry of Education and one of the founders of the Society of Serbian Letters. Appointed full member on 27 May 1842.",
     "source_url": "https://www.sanu.ac.rs/clan/popovic-jovan-sterija/"
+  },
+  {
+    "id": "nikola-tesla",
+    "image": "assets/portraits/nikola-tesla.jpg",
+    "image_source": "https://www.loc.gov/item/2014684845/",
+    "image_credit": "Napoleon Sarony, portret Nikole Tesle, oko 1890. godine, Library of Congress, zbirka George Grantham Bain.",
+    "image_credit_en": "Napoleon Sarony, portrait of Nikola Tesla, c. 1890, Library of Congress, George Grantham Bain Collection."
+  },
+  {
+    "id": "jovan-stejic",
+    "image": "assets/portraits/jovan-stejic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Jovan_Steji%C4%87.png",
+    "image_credit": "Непознати гравер, према калотипији Анастаса Јовановића око 1850; Знаменити Срби XIX века, II (1903).",
+    "image_credit_en": "Unknown engraver after a calotype by Anastas Jovanović, c. 1850; Eminent Serbs of the Nineteenth Century, II (1903)."
+  },
+  {
+    "id": "djura-danicic",
+    "image": "assets/portraits/djura-danicic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:%C4%90uro_Dani%C4%8Di%C4%87.jpg",
+    "image_credit": "Непознати аутор · Музеј Војводине, Нови Сад.",
+    "image_credit_en": "Unknown artist · Museum of Vojvodina, Novi Sad."
+  },
+  {
+    "id": "isidora-sekulic",
+    "image": "assets/portraits/isidora-sekulic.jpg",
+    "image_source": "https://archive.org/details/nylaende1920/page/n362/mode/1up",
+    "image_credit": "Nepotpisana fotografija, Nylænde, br. 23, 1. decembar 1920, str. 353; Nacionalna biblioteka Norveške (isečak).",
+    "image_credit_en": "Unattributed photograph, Nylænde, no. 23, 1 December 1920, p. 353; National Library of Norway (detail)."
+  },
+  {
+    "id": "jovan-hadzic",
+    "image": "assets/portraits/jovan-hadzic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Novak_Radoni%C4%87_-_Jovan_Had%C5%BEi%C4%87%2C_GMS.png",
+    "image_credit": "Novak Radonić, Galerija Matice srpske",
+    "image_credit_en": "Novak Radonić, Gallery of Matica Srpska"
+  },
+  {
+    "id": "atanasije-stojkovic",
+    "image": "assets/portraits/atanasije-stojkovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Atanasije_Stojkovic_by_Djurkovic_(cropped).jpg",
+    "image_credit": "Павле Ђурковић, портрет Атанасија Стојковића.",
+    "image_credit_en": "Pavle Đurković, portrait of Atanasije Stojković."
+  },
+  {
+    "id": "jovan-ducic",
+    "image": "assets/portraits/jovan-ducic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Bosanska_vila_-_Jovan_Ducic_%28cropped%29.jpg",
+    "image_credit": "Nepoznati autor, Bosanska vila, br. 20, 31. oktobar 1900.",
+    "image_credit_en": "Unknown artist, Bosanska vila, no. 20, 31 October 1900"
+  },
+  {
+    "id": "laza-kostic",
+    "image": "assets/portraits/laza-kostic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Pesnik_Laza_Kosti%C4%87%2C_GMS.png",
+    "image_credit": "Uroš Predić, portret Laze Kostića, Galerija Matice srpske",
+    "image_credit_en": "Uroš Predić, portrait of Laza Kostić, Gallery of Matica Srpska"
+  },
+  {
+    "id": "ilarion-ruvarac",
+    "image": "assets/portraits/ilarion-ruvarac.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:IlarionRuvarac.jpg",
+    "image_credit": "Istorijski portret Ilariona Ruvarca, nepoznati autor",
+    "image_credit_en": "Historical portrait of Ilarion Ruvarac, unknown photographer"
+  },
+  {
+    "id": "jovan-boskovic",
+    "image": "assets/portraits/jovan-boskovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Jovan_Bo%C5%A1kovi%C4%87.jpg",
+    "image_credit": "Nepoznati autor, kalendar Orao za 1894. godinu, Karlovačka gimnazija",
+    "image_credit_en": "Unknown artist, Orao calendar for 1894, Karlovci Gymnasium"
+  },
+  {
+    "id": "mihajlo-pupin",
+    "image": "assets/portraits/mihajlo-pupin.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mihajlo_Pupin.jpg",
+    "image_credit": "Fotografija iz 1890, nepoznati autor",
+    "image_credit_en": "Photograph from 1890, unknown photographer"
+  },
+  {
+    "id": "marko-car",
+    "image": "assets/portraits/marko-car.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Marko_Car.jpg",
+    "image_credit": "Nepoznati fotograf, oko 1885; Stare srpske slike, Wikimedia Commons.",
+    "image_credit_en": "Unknown photographer, c. 1885; Stare srpske slike, Wikimedia Commons."
+  },
+  {
+    "id": "slobodan-jovanovic",
+    "image": "assets/portraits/slobodan-jovanovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Slobodan_Jovanovi%C4%87_(Vreme,_1930).jpg",
+    "image_credit": "Nepotpisana fotografija, Vreme, 30. decembar 1930; Wikimedia Commons.",
+    "image_credit_en": "Unattributed photograph, Vreme, 30 December 1930; Wikimedia Commons."
+  },
+  {
+    "id": "pavle-safarik",
+    "image": "assets/portraits/pavle-safarik.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Pavel_Jozef_%C5%A0af%C3%A1rik_portrait.jpg",
+    "image_credit": "Портрет Карола Милослава Лехотског · Милица Ђукић, Музеј војвођанских Словака, инв. 122 (2016). Смањена репродукција.",
+    "image_credit_en": "Portrait by Karol Miloslav Lehotský · Milica Đukić, Museum of Vojvodinian Slovaks, inv. 122 (2016). Reduced reproduction.",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "milos-obrenovic",
+    "image": "assets/portraits/milos-obrenovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Kne%C5%BEevi%C4%87_-_Portret_Milo%C5%A1a_Obrenovi%C4%87a2.jpg",
+    "image_credit": "Урош Кнежевић, портрет кнеза Милоша Обреновића, XIX век · Историјски музеј Србије.",
+    "image_credit_en": "Uroš Knežević, portrait of Prince Miloš Obrenović, 19th century · Historical Museum of Serbia."
+  },
+  {
+    "id": "vuk-vrcevic",
+    "image": "assets/portraits/vuk-vrcevic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Vuk_Vr%C4%8Devi%C4%87.pdf",
+    "image_credit": "Непознати аутор, Знаменити Срби XIX века, I (1901) · Библиотека града Београда, Завичајно одељење.",
+    "image_credit_en": "Unknown artist, Eminent Serbs of the Nineteenth Century, I (1901) · Belgrade City Library, Local History Department."
+  },
+  {
+    "id": "adam-dragosavljevic",
+    "image": "assets/portraits/adam-dragosavljevic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Adam_Dragosavljevi%C4%87.pdf",
+    "image_credit": "Непознати аутор, Знаменити Срби XIX века, III (1904) · Библиотека града Београда, Завичајно одељење.",
+    "image_credit_en": "Unknown artist, Eminent Serbs of the Nineteenth Century, III (1904) · Belgrade City Library, Local History Department."
+  },
+  {
+    "id": "dimitrije-frusic",
+    "image": "assets/portraits/dimitrije-frusic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Dimitrije_Fru%C5%A1i%C4%87.pdf",
+    "image_credit": "Непознати аутор, Знаменити Срби XIX века, I (1901) · Библиотека града Београда, Завичајно одељење.",
+    "image_credit_en": "Unknown artist, Eminent Serbs of the Nineteenth Century, I (1901) · Belgrade City Library, Local History Department."
+  },
+  {
+    "id": "nikola-pasic",
+    "image": "assets/portraits/nikola-pasic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Nikola_Pa%C5%A1i%C4%87_cph.3b31626.jpg",
+    "image_credit": "Harris & Ewing, 1919 · Конгресна библиотека, САД.",
+    "image_credit_en": "Harris & Ewing, 1919 · Library of Congress, USA."
+  },
+  {
+    "id": "jevrem-obrenovic",
+    "image": "assets/portraits/jevrem-obrenovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D1%98%D0%B5_%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B_jevrem_obrenovic_1835.jpg",
+    "image_credit": "Георгије Бакаловић (1835) · дигитална репродукција Gmihail, Wikimedia Commons (2014). Смањена резолуција.",
+    "image_credit_en": "Georgije Bakalović (1835) · digital reproduction by Gmihail, Wikimedia Commons (2014). Reduced resolution.",
+    "image_license": "CC BY-SA 3.0 RS",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/rs/"
+  },
+  {
+    "id": "milica-stojadinovic-srpkinja",
+    "image": "assets/portraits/milica-stojadinovic-srpkinja.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Milica_Stojadinovi%C4%87_Srpkinja.pdf",
+    "image_credit": "Непознати аутор, Знаменити Срби XIX века, III (1904) · Библиотека града Београда, Завичајно одељење.",
+    "image_credit_en": "Unknown artist, Eminent Serbs of the Nineteenth Century, III (1904) · Belgrade City Library, Local History Department."
+  },
+  {
+    "id": "ilija-garasanin",
+    "image": "assets/portraits/ilija-garasanin.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Ilija_Gara%C5%A1anin_(cropped).jpg",
+    "image_credit": "Анастас Јовановић, литографија (1852) · Народна библиотека Србије, Збирка графика Анастаса Јовановића.",
+    "image_credit_en": "Anastas Jovanović, lithograph (1852) · National Library of Serbia, Anastas Jovanović Print Collection."
+  },
+  {
+    "id": "mihail-petrovich-pogodin",
+    "image": "assets/portraits/mihail-petrovich-pogodin.png",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Michail_Pogodin.jpg",
+    "image_credit": "Василиј Перов, портрет Михаила Погодина (1872) · Државна Третјаковска галерија.",
+    "image_credit_en": "Vasily Perov, portrait of Mikhail Pogodin (1872) · State Tretyakov Gallery."
+  },
+  {
+    "id": "dimitrije-milakovic",
+    "image": "assets/portraits/dimitrije-milakovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Dimitrije_Milakovi%C4%87.pdf",
+    "image_credit": "Непознати аутор, Знаменити Срби XIX века, III (1904) · Библиотека града Београда, Завичајно одељење.",
+    "image_credit_en": "Unknown artist, Eminent Serbs of the Nineteenth Century, III (1904) · Belgrade City Library, Local History Department."
+  },
+  {
+    "id": "josif-milovuk",
+    "image": "assets/portraits/josif-milovuk.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Dimitrije_Avramovi%C4%87_-_Josif_Milovuk,_GMS.png",
+    "image_credit": "Димитрије Аврамовић, XIX век · Галерија Матице српске.",
+    "image_credit_en": "Dimitrije Avramović, 19th century · Gallery of Matica Srpska."
   }
 ]
