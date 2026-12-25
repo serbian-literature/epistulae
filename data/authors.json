@@ -486,5 +486,32 @@
     "image_source": "https://commons.wikimedia.org/wiki/File:Robert_Underwood_Johnson_in_1920.jpg",
     "image_credit": "Агенција Bain News Service, 1920 · Конгресна библиотека САД.",
     "image_credit_en": "Bain News Service, 1920 · Library of Congress."
+  },
+  {
+    "id": "cedomilj-mijatovic",
+    "image": "assets/portraits/cedomilj-mijatovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Cedomilj_Mijatovic_cropped.jpg",
+    "image_credit": "Портрет, око 1907, из књиге Чедомиља Мијатовића; извор Wikimedia Commons.",
+    "image_credit_en": "Portrait, c. 1907, from a book by Čedomilj Mijatović; Wikimedia Commons.",
+    "born": 1842,
+    "died": 1932
+  },
+  {
+    "id": "woodrow-wilson",
+    "image": "assets/portraits/woodrow-wilson.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Woodrow_Wilson_in_1919.jpg",
+    "image_credit": "Harris & Ewing, 1919 · Конгресна библиотека САД.",
+    "image_credit_en": "Harris & Ewing, 1919 · Library of Congress.",
+    "born": 1856,
+    "died": 1924
+  },
+  {
+    "id": "robert-lansing",
+    "image": "assets/portraits/robert-lansing.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Robert_Lansing.jpg",
+    "image_credit": "Harris & Ewing, The World's Work, 30 (1915), стр. 264.",
+    "image_credit_en": "Harris & Ewing, The World's Work, 30 (1915), p. 264.",
+    "born": 1864,
+    "died": 1928
   }
 ]
