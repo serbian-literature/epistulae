@@ -513,5 +513,17 @@
     "image_credit_en": "Harris & Ewing, The World's Work, 30 (1915), p. 264.",
     "born": 1864,
     "died": 1928
+  },
+  {
+    "id": "sava-grujic",
+    "born": 1840,
+    "died": 1913,
+    "image": "assets/portraits/sava-grujic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:GeneralSavaGrujic1912.jpg",
+    "image_credit": "М. Јовановић, Сава Грујић (1912) · Народна библиотека Србије",
+    "image_credit_en": "M. Jovanovitch, Sava Grujić (1912) · National Library of Serbia",
+    "bio_sr": "Сава Грујић био је српски државник, дипломата и генерал. Био је министар војни и министар иностраних дела, посланик у Атини, Петрограду и Цариграду, председник Државног савета и редовни члан Српског ученог друштва од 1875.",
+    "bio_en": "Sava Grujić was a Serbian statesman, diplomat and general. He served as Minister of War and Foreign Affairs, envoy to Athens, Saint Petersburg and Constantinople, and president of the State Council. He became a full member of the Serbian Learned Society in 1875.",
+    "source_url": "https://www.sanu.ac.rs/clan/grujic-sava/"
   }
 ]
