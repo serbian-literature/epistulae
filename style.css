@@ -220,3 +220,7 @@ header .mast .brand{display:inline-flex;align-items:center;gap:8px;white-space:n
  .about-art{justify-self:center;max-width:min(300px,100%)}
  .ep-about .painter-group+.painter-group{border-left:none;padding:0}
 }
+
+/* Illuminated portal initial, tinted for this collection. */
+header .mast .brand .brand-icon{--initial:url("sl.svg?v=5");width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
+@media(max-width:760px){header .mast .brand .brand-icon{width:29px;height:34px;flex-basis:29px}}
