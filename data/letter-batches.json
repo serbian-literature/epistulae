@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "count": 2744,
   "batches": [
     {
@@ -449,6 +449,13 @@
     {
       "path": "data/translations/vuk-4567-bodypass-en-p.json",
       "count": 3,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-20261225-recovery21.json",
+      "count": 21,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
