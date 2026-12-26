@@ -537,5 +537,35 @@
     "bio_sr": "Стојан Новаковић био је историчар, филолог, професор Велике школе и државник. Обављао је дужност министра и председника владе Србије, а од 1906. до 1915. био је председник Српске краљевске академије.",
     "bio_en": "Stojan Novaković was a historian, philologist, professor at the Great School and statesman. He served as a minister and prime minister of Serbia, and was president of the Serbian Royal Academy from 1906 to 1915.",
     "source_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+  },
+  {
+    "id": "slavko-grujic",
+    "born": 1871,
+    "died": 1937,
+    "image": "assets/portraits/slavko-grujic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Slavko_Y._Grouitch_LCCN2016827696.jpg",
+    "image_credit": "Библиотека Конгреса САД, Национална фотографска компанија, 1920. (исечак архивског снимка)",
+    "image_credit_en": "Library of Congress, National Photo Company, 1920 (crop of archival photograph)",
+    "bio_sr": "Славко Грујић, син Јеврема Грујића, био је српски и југословенски дипломата. Службовао је, између осталог, у Атини, Петрограду, Лондону, Женеви и Берну, а после Првог светског рата био је посланик у Вашингтону. Са супругом Мејбл учествовао је у хуманитарним пројектима за Србију.",
+    "bio_en": "Slavko Grujić, son of Jevrem Grujić, was a Serbian and Yugoslav diplomat. He served in Athens, St Petersburg, London, Geneva and Bern, among other postings, and represented his country in Washington after the First World War. He and his wife Mabel supported humanitarian projects for Serbia.",
+    "source_url": "https://domjevremagrujica.com/o-porodici"
+  },
+  {
+    "id": "jevrem-simic",
+    "born": 1876,
+    "died": 1936,
+    "bio_sr": "Јеврем Симић био је правник и дипломата. У дипломатску службу ступио је 1903. године, службовао у конзулатима и посланствима Србије, а крајем 1918. био је привремени отправник послова у Вашингтону. Касније је био посланик у Варшави и при Светој столици.",
+    "bio_en": "Jevrem Simić was a lawyer and diplomat. He entered the diplomatic service in 1903, served at Serbian consulates and legations, and was acting chargé d’affaires in Washington in late 1918. He subsequently represented his country in Warsaw and at the Holy See.",
+    "source_url": "https://anali.rs/xml/202-/2021c/2021-1c-04-lat.pdf#page=32",
+    "portrait_candidate_source": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5922626/obiekty/349653"
+  },
+  {
+    "id": "ljubomir-mihailovic",
+    "born": 1874,
+    "died": 1957,
+    "bio_sr": "Љубомир Михаиловић био је српски дипломата, школован у Београду и Паризу. Службовао је у Црној Гори током Првог светског рата, а 1917. упућен је у Вашингтон као посланик Краљевине Србије. После рата био је народни посланик.",
+    "bio_en": "Ljubomir Mihailović was a Serbian diplomat educated in Belgrade and Paris. He served in Montenegro during the First World War and was sent to Washington in 1917 as the Kingdom of Serbia’s minister. He subsequently became a member of parliament.",
+    "source_url": "https://www.rastko.rs/istorija/zaduzbinari/msofronijevic1995/15.html",
+    "portrait_candidate_source": "https://commons.wikimedia.org/wiki/File:Љубомир_М._Михаиловић.jpg"
   }
 ]
