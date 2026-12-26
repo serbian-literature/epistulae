@@ -525,5 +525,17 @@
     "bio_sr": "Сава Грујић био је српски државник, дипломата и генерал. Био је министар војни и министар иностраних дела, посланик у Атини, Петрограду и Цариграду, председник Државног савета и редовни члан Српског ученог друштва од 1875.",
     "bio_en": "Sava Grujić was a Serbian statesman, diplomat and general. He served as Minister of War and Foreign Affairs, envoy to Athens, Saint Petersburg and Constantinople, and president of the State Council. He became a full member of the Serbian Learned Society in 1875.",
     "source_url": "https://www.sanu.ac.rs/clan/grujic-sava/"
+  },
+  {
+    "id": "stojan-novakovic",
+    "born": 1842,
+    "died": 1915,
+    "image": "assets/portraits/stojan-novakovic.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Stojan_Novakovi%C4%87_with_signature_cropped.jpg",
+    "image_credit": "Портрет из издања Феликса Каница и Богољуба Јовановића, пре 1904. · Wikimedia Commons",
+    "image_credit_en": "Portrait from the work of Felix Philipp Kanitz and Bogoljub Jovanović, before 1904 · Wikimedia Commons",
+    "bio_sr": "Стојан Новаковић био је историчар, филолог, професор Велике школе и државник. Обављао је дужност министра и председника владе Србије, а од 1906. до 1915. био је председник Српске краљевске академије.",
+    "bio_en": "Stojan Novaković was a historian, philologist, professor at the Great School and statesman. He served as a minister and prime minister of Serbia, and was president of the Serbian Royal Academy from 1906 to 1915.",
+    "source_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
   }
 ]
