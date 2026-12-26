@@ -16,3 +16,27 @@
 @media(max-width:520px){.ep-ph-filters{grid-template-columns:1fr}.ep-ph-report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ep-ph-download{margin-left:0}.ep-ph-dossier{margin-bottom:.8rem}}
 
 .full-search-form .ep-ph-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.ep-ph-dual,.ep-parallel,.ep-parallel-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}.ep-parallel-heading h3{font-size:1rem;margin:.6rem 0}.ep-parallel>div,.ep-parallel-p{min-width:0;overflow-wrap:anywhere}.ep-parallel>div+div,.ep-parallel-p:nth-child(even){border-inline-start:1px solid var(--line);padding-inline-start:.8rem}.ep-parallel-p{margin-block:.5rem}@media(max-width:520px){.full-search-form .ep-ph-filters,.ep-ph-dual{grid-template-columns:1fr}.ep-parallel{gap:.55rem;font-size:.86rem}.ep-parallel-heading{gap:.55rem}.ep-parallel-note{font-size:.78rem}}
+
+/* Parallel reading: shared aligned viewport, proportional lock for unmatched paragraphs.
+   The two columns never collapse into a vertical stack, including phone widths. */
+.ep-reader-parallel{grid-template-columns:minmax(0,1fr)}
+.ep-reader-parallel>article{grid-row:1;min-width:0}
+.ep-reader-parallel>aside{grid-row:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.ep-reader-parallel .letter-body{max-width:none}
+.ep-reader-parallel .language-tabs{scroll-margin-top:5rem}
+.ep-parallel-heading{position:sticky;top:0;background:var(--ivory);z-index:1;padding-block:.4rem;border-bottom:1px solid var(--line)}
+.ep-parallel-scroll{height:clamp(15rem,65vh,40rem);height:clamp(15rem,65dvh,40rem);overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;overscroll-behavior-y:contain;touch-action:pan-y;scroll-behavior:auto!important}
+.ep-parallel-scroll:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.ep-parallel-aligned{align-content:start;align-items:start;grid-auto-rows:max-content}
+.ep-parallel-proportional>div{padding-inline-end:.35rem}
+.ep-parallel-proportional>div+div{padding-inline-start:.8rem}
+.ep-parallel-proportional .ep-parallel-p:nth-child(even){border:0;padding-inline-start:0}
+.ep-parallel-aligned .ep-parallel-p:nth-child(even){border-inline-start:1px solid var(--line);padding-inline-start:.8rem}
+@media(max-width:520px){
+ .ep-reader-parallel>aside{grid-template-columns:1fr}
+ .ep-reader-parallel>article{padding:10px}
+ .ep-parallel,.ep-parallel-heading{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+ .ep-parallel-heading h3{font-size:.85rem;overflow-wrap:anywhere}
+ .ep-parallel-scroll{scrollbar-gutter:auto}
+ .ep-parallel-proportional>div+div,.ep-parallel-aligned .ep-parallel-p:nth-child(even){padding-inline-start:.5rem}
+}
