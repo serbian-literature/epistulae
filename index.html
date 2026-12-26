@@ -1,6 +1,65 @@
-<!doctype html><html lang="sr-Cyrl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f4ed"><title>Epistulae — Преписка српских аутора</title>
+<!doctype html><html lang="sr-Cyrl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f4ed"><style id="sl-screen">
+html.sl-wait,html.sl-wait body{background:#704e65!important}
+html.sl-wait body>*:not(#sl-loader){visibility:hidden!important}
+#sl-loader{display:none}
+.sl-wait #sl-loader{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:1.3rem;background:#704e65;z-index:2147483647;isolation:isolate;color:#fff;text-align:center;font:16px/1.5 Georgia,serif}
+#sl-loader img{display:block;width:clamp(78px,17vmin,140px);height:auto;aspect-ratio:1;object-fit:fill;scale:1.16775 1;animation:sl-leap 1.75s cubic-bezier(.4,0,.3,1) infinite;box-shadow:0 6px 18px #0003}
+#sl-loader .sl-status{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#sl-loader button{font:inherit;background:transparent;color:inherit;border:1px solid;padding:.5em 1em;cursor:pointer}
+#sl-loader [hidden]{display:none!important}
+@keyframes sl-leap{0%{transform:translateY(0) rotate(0)}12%{transform:translateY(5%) scale(1.04,.96)}44%{transform:translateY(-36%) rotate(185deg)}73%{transform:translateY(0) rotate(360deg) scale(1.05,.95)}86%{transform:translateY(-7%) rotate(360deg)}100%{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#sl-loader img{animation:none}}
+</style>
+<link rel="preload" as="image" href="/sl-epistulae.svg">
+<script>document.documentElement.classList.add('sl-wait')</script>
+<title>Epistulae — Преписка српских аутора</title>
 <link rel="icon" type="image/svg+xml" href="sl.svg?v=6"><meta name="description" content="Дигитална читаоница и мрежа преписке српских аутора."><link rel="stylesheet" href="style.css?v=20261225z"><link rel="stylesheet" href="/philology/card.css"><link rel="stylesheet" href="philology-epistulae.css?v=3"><script src="core.js?v=34" defer></script><script src="/philology/card.js" defer></script><script src="philology-adapter.js?v=5" defer></script><script src="map.js?v=20261225w" defer></script><script src="app.js?v=20261226sync3" defer></script><link rel="stylesheet" href="/translation-link.css?v=1"></head>
 <body><a class="skip" href="#content">Пређи на садржај</a><header><div class="wrap portal-return"><a id="portal-return" href="https://serbian-literature.github.io/">← Српска књижевност</a></div><div class="mast"><a class="brand" href="#home"><span class="brand-icon" aria-hidden="true"></span><span class="brand-name">Epistulae</span></a><nav id="nav" aria-label="Главни мени"></nav><div class="language" aria-label="Language"><a href="#sacuvano" id="saved-nav" class="saved-nav" aria-label="Сачувана писма" title="Сачувана писма"></a><div class="language-sr"><button data-lang="sr-Cyrl" lang="sr-Cyrl" aria-pressed="true">Ћир</button><button data-lang="sr-Latn" lang="sr-Latn" aria-pressed="false">Lat</button></div><div class="language-en"><button data-lang="en" lang="en" aria-pressed="false">En</button></div></div></div></header>
 <main id="content"><div id="page" class="wrap"><div class="loading" role="status">Учитавање преписке…</div></div></main>
 <footer><div class="wrap footer"><div><a class="brand" href="#home">Epistulae<span>✦</span></a><span id="footer-label">Преписка српских аутора</span></div><div><a href="/">Serbian Literature ↗</a> · <a href="#about" id="about-link">О пројекту</a></div></div></footer>
+<div id="sl-loader" role="status"><img src="/sl-epistulae.svg" alt=""><span class="sl-status">Учитавање… / Loading…</span><button hidden type="button">Понови учитавање / Retry</button></div>
+<script>
+(()=>{
+const html=document.documentElement,root=document.querySelector('main'),screen=document.getElementById('sl-loader'),retry=screen.querySelector('button');
+let serial=0,timer,waiting=true,changed=false,frame=0;
+retry.onclick=()=>location.reload();
+function begin(){
+ waiting=true;changed=false;serial++;clearTimeout(timer);
+ html.classList.add('sl-wait');document.body.setAttribute('aria-busy','true');retry.hidden=true;
+ timer=setTimeout(()=>{retry.hidden=false},25000);
+}
+const busyText=/^(?:учитава(?:ње|м)|učitava(?:nje|m)|loading)(?:\s|…|\.|$)/i;
+function busy(){
+ if(root.querySelector('[aria-busy="true"]:not([hidden])'))return true;
+ for(const el of root.querySelectorAll('.loading,[role="status"],#text-body,#v2-text-body,.hero p,main > p')){
+  if(!el.closest('[hidden]')&&busyText.test(el.textContent.trim().slice(0,80)))return true;
+ }
+ return !root.firstElementChild&&!root.textContent.trim();
+}
+function check(){
+ frame=0;
+ if(!waiting||!changed||busy())return;
+ const token=serial;
+ requestAnimationFrame(()=>{
+  if(!waiting||token!==serial||busy())return;
+  waiting=false;clearTimeout(timer);document.body.removeAttribute('aria-busy');html.classList.remove('sl-wait');
+ });
+}
+function inspect(){
+ if(!waiting&&busy())begin();
+ if(!waiting)return;
+ changed=true;
+ if(!frame)frame=requestAnimationFrame(check);
+}
+new MutationObserver(inspect).observe(root,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','aria-busy']});
+addEventListener('hashchange',()=>{
+ if(location.hash.includes('/p-')||location.hash==='#main')return;
+ begin();
+ // A change of anchor within an already rendered reader needs no new data.
+ if(!/^#prilog\//.test(location.hash))requestAnimationFrame(()=>{if(waiting&&!changed&&!busy())inspect()});
+},true);
+addEventListener('pageshow',e=>{if(e.persisted)inspect()});
+begin();
+})();
+</script>
 </body></html>
