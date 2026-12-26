@@ -2615,5 +2615,372 @@
     ],
     "mentions": [],
     "reply_to": null
+  },
+  {
+    "id": "petar-i-milovic-1807-11-28-orlovic",
+    "group": "archive",
+    "resource": "edition",
+    "title": "Писмо: Петар I Петровић Његош → Симо Орловић",
+    "sender_id": "petar-i-petrovic-njegos",
+    "sender_name_sr": "Петар I Петровић Његош",
+    "sender_name_en": "Petar I Petrović-Njegoš",
+    "recipient_id": "simo-orlovic",
+    "recipient_name_sr": "Симо Орловић",
+    "recipient_name_en": "Simo Orlović",
+    "date": "1807-11-28",
+    "date_label": "На Цетиње, Ноемвра 28, 1807.",
+    "date_certainty": "exact-as-printed",
+    "place_id": "cetinje",
+    "place_sr": "Цетиње",
+    "place_en": "Cetinje",
+    "lat": 42.3906,
+    "lon": 18.9142,
+    "place_certainty": "explicit-city",
+    "destination_id": "stanjevici",
+    "destination_sr": "Стањевићи",
+    "destination_en": "Stanjevići",
+    "language": "sr",
+    "text_sr": "Мој драги Симо,\n\nНапиши господину делигату от моје стране, како сам по његовому писму био увјерен да мои два брода неће бити постављени у број међу другијема бродовима, које они узимају, и како сам послијед разумио, да је верху једнога мојега брода изишла сетенција на капетан Васа Ђурасовића да га плати, тога ради да шиљем тебе како мојега секретара, да устмено зато говориш и да ми донесеш чисти отговор шчо бих ја узео верху тога дјела моје мјере, ово ћеш лијепо и учтиво написат с договором и совјетом отца Доментијана и Савинијема коих љубезно поздрављам, и кад свершите, пошлите ми да подпишем, пак ћеш ти поћи у Котор и писмо понијет, јер Сава не може да му се опет болест не поврати, а за пушке Миша Дубовичанина река ми је сердар Ђико да ће к мене доћи овдје, и ако се не погодисмо, може их продати коме хоће, ја сам\n\nваш доброжелатељ\nвладика Петровић.\n\nНа Цетиње,\nНоемвра 28,\n1807.\n\n[На полеђини стоји: „Благородному Симу Орловићу на Стањевић“.]",
+    "text_en": "My dear Simo,\n\nWrite to the gentleman delegate on my behalf that, on the strength of his letter, I had been assured that my two ships would not be included among the other ships they are seizing, and that I subsequently learned that a judgment concerning one of my ships had been issued requiring Captain Vasa Đurasović to pay for it. For that reason I am sending you as my secretary, to discuss the matter orally and bring me a clear answer so that I may take my measures in the affair. Write this politely and courteously, in consultation and with the advice of Father Domentijan and of Sava, whom I greet cordially; when you have finished, send it to me for my signature, and then you are to go to Kotor and take the letter, since Sava cannot go for fear that his illness may return. As for Mišo Dubovičanin's guns, Serdar Điko told me he would come to see me here, and if we do not reach agreement, he can sell them to whomever he wishes. I am\n\nyour well-wisher,\nBishop Petrović.\n\nAt Cetinje,\n28 November,\n1807.\n\n[On the reverse: 'To the noble Simo Orlović at Stanjevići.']",
+    "translation_type": "machine",
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "source_title": "Јевто М. Миловић, „Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)“, Историски записи, год. III, књ. V, св. 4–6, Цетиње, 1950, стр. 224–244. стр. 226",
+    "source_collection_title": "Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)",
+    "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=3",
+    "facsimile_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=3",
+    "printed_pages": [
+      226
+    ],
+    "source_scope": "Complete official published letter; editorial commentary and footnote markers excluded, envelope text retained where published.",
+    "source_quality": "Text directly compared with the printed source pages. Milović explicitly states the historical documents were published in modernized orthography (p224). Original autograph not independently collated.",
+    "source_revision": {
+      "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf",
+      "raw_pdf_sha256": "452463a280d9b143ebe9c65a219ce643c65da58c525fd4d52e1d5cf18a0d8644",
+      "pdf_page_numbers": [
+        3
+      ],
+      "printed_pages": [
+        226
+      ]
+    },
+    "source_sha256": "d7a843d05d67eaf242c5983e8b8b6bd956fb6eab79b648e27ac55e1f30e3d73b",
+    "rights_status": "historical-official-administrative-document",
+    "notes_sr": "Службено писмо црногорског митрополита и владара, према документарном издању из 1950. (стр. 224: приређивач наводи објављивање новом ортографијом). Државни архив у Задру, Miscellanea 34, збирка према уводу издања; појединачна сигнатура није наведена. Издвојен само ауторски документ.",
+    "notes_en": "Official administrative/diplomatic letter of the prince-bishop and ruler of Montenegro. Modernized spelling follows the 1950 documentary edition (explicit editorial statement p224). State Archive Zadar, Miscellanea 34 as collection stated in the introduction; specific item signature not documented. Authorial document only; modern editorial notes are excluded. Official documents: Montenegro Copyright Act art. 8, https://www.wipo.int/wipolex/en/legislation/details/22248; Serbia Copyright Act art. 6.",
+    "status": "extant",
+    "topics": [
+      "politics"
+    ],
+    "mentions": [],
+    "reply_to": null,
+    "destination_lat": 42.29,
+    "destination_lon": 18.86,
+    "destination_place_certainty": "approximate-monastery"
+  },
+  {
+    "id": "petar-i-milovic-1807-11-29-orlovic",
+    "group": "archive",
+    "resource": "edition",
+    "title": "Писмо: Петар I Петровић Његош → Симо Орловић",
+    "sender_id": "petar-i-petrovic-njegos",
+    "sender_name_sr": "Петар I Петровић Његош",
+    "sender_name_en": "Petar I Petrović-Njegoš",
+    "recipient_id": "simo-orlovic",
+    "recipient_name_sr": "Симо Орловић",
+    "recipient_name_en": "Simo Orlović",
+    "date": "1807-11-29",
+    "date_label": "На Цетиње, Ноем. 29. 1807.",
+    "date_certainty": "exact-as-printed",
+    "place_id": "cetinje",
+    "place_sr": "Цетиње",
+    "place_en": "Cetinje",
+    "lat": 42.3906,
+    "lon": 18.9142,
+    "place_certainty": "explicit-city",
+    "destination_id": "stanjevici",
+    "destination_sr": "Стањевићи",
+    "destination_en": "Stanjevići",
+    "language": "sr",
+    "text_sr": "Мој драги Симо,\n\nПођи и понеси ово писмо у Котор господину делигату и разговори се с ним поради моје два брода шчо ми је даровао Сињавин, али немој нишча говорити шчо није пристојно и разложито, него само ради знат по којим правом и разлогом оне бродове узимају преко кондицијах међу ђенералом Мармонтом, Барјатинским и Санковским учињенијех. Господина делигата поздрави с моје стране сердечно и кад се вратиш на Стањевиће, пиши ми шчо ти је отговорио словесно, в прочем јесам\n\nваш доброжелатељ\nВладика Петр.\n\nНа Цетиње\nНоем. 29. 1807.\n\n[Споља: „Благородному господину Симу Орловичу. На Стањевиће“.]",
+    "text_en": "My dear Simo,\n\nGo and take this letter to the gentleman delegate at Kotor, and speak with him about the two ships Senyavin gave me. But say nothing that is not proper and reasonable; seek only to learn by what right and for what reason they are seizing those ships, notwithstanding the conditions agreed between General Marmont, Baryatinsky and Sankovsky. Greet the gentleman delegate warmly on my behalf, and when you return to Stanjevići, write to me what he answered you orally. In all else I am\n\nyour well-wisher,\nBishop Petar.\n\nAt Cetinje,\n29 November 1807.\n\n[Address: 'To the noble gentleman Simo Orlović. At Stanjevići.']",
+    "translation_type": "machine",
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "source_title": "Јевто М. Миловић, „Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)“, Историски записи, год. III, књ. V, св. 4–6, Цетиње, 1950, стр. 224–244. стр. 227",
+    "source_collection_title": "Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)",
+    "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=4",
+    "facsimile_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=4",
+    "printed_pages": [
+      227
+    ],
+    "source_scope": "Complete official published letter; editorial commentary and footnote markers excluded, envelope text retained where published.",
+    "source_quality": "Text directly compared with the printed source pages. Milović explicitly states the historical documents were published in modernized orthography (p224). Original autograph not independently collated.",
+    "source_revision": {
+      "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf",
+      "raw_pdf_sha256": "452463a280d9b143ebe9c65a219ce643c65da58c525fd4d52e1d5cf18a0d8644",
+      "pdf_page_numbers": [
+        4
+      ],
+      "printed_pages": [
+        227
+      ]
+    },
+    "source_sha256": "f6e15222e601c8d1241f73a5cd39a981bb51e218e818d745269f558a59a5c93b",
+    "rights_status": "historical-official-administrative-document",
+    "notes_sr": "Службено писмо црногорског митрополита и владара, према документарном издању из 1950. (стр. 224: приређивач наводи објављивање новом ортографијом). Државни архив у Задру, Miscellanea 34, збирка према уводу издања; појединачна сигнатура није наведена. Издвојен само ауторски документ.",
+    "notes_en": "Official administrative/diplomatic letter of the prince-bishop and ruler of Montenegro. Modernized spelling follows the 1950 documentary edition (explicit editorial statement p224). State Archive Zadar, Miscellanea 34 as collection stated in the introduction; specific item signature not documented. Authorial document only; modern editorial notes are excluded. Official documents: Montenegro Copyright Act art. 8, https://www.wipo.int/wipolex/en/legislation/details/22248; Serbia Copyright Act art. 6.",
+    "status": "extant",
+    "topics": [
+      "politics"
+    ],
+    "mentions": [],
+    "reply_to": null,
+    "destination_lat": 42.29,
+    "destination_lon": 18.86,
+    "destination_place_certainty": "approximate-monastery"
+  },
+  {
+    "id": "petar-i-milovic-1807-12-03-orlovic",
+    "group": "archive",
+    "resource": "edition",
+    "title": "Писмо: Петар I Петровић Његош → Симо Орловић",
+    "sender_id": "petar-i-petrovic-njegos",
+    "sender_name_sr": "Петар I Петровић Његош",
+    "sender_name_en": "Petar I Petrović-Njegoš",
+    "recipient_id": "simo-orlovic",
+    "recipient_name_sr": "Симо Орловић",
+    "recipient_name_en": "Simo Orlović",
+    "date": "1807-12-03",
+    "date_label": "на Цетиње, декебра 3, 1807.",
+    "date_certainty": "exact-as-printed",
+    "place_id": "cetinje",
+    "place_sr": "Цетиње",
+    "place_en": "Cetinje",
+    "lat": 42.3906,
+    "lon": 18.9142,
+    "place_certainty": "explicit-city",
+    "destination_id": null,
+    "destination_sr": null,
+    "destination_en": null,
+    "language": "sr",
+    "text_sr": "Мој драги Симо,\n\nЈа сам сва писма, такођер и пашпорт подписа. А ви ћете тамо запечатит, како та моја тако и то отца Доментиана, и ако не бисте застали росијски брик под Нови, наћи ћете мислим и рагузиски порат Гружу другијех росијскијех бродовах, и то писмо отца Доментиана можете предати капитану от истијех бродовах најстаријему и препоручити от моје стране да би га по первој оказии послао господину вице адмираљу и каваљеру Сињавину. Господина ђенерала Ларистона поздравите сердечно от моје банде, ја се надам на његово правосудије, да нећу усилован бити за моје бродове кои су ми даровани, височајшему двору нашему жалбу приносити, поступаћеш у свему складно и лијепо, како се пристои, нека ти Сава да от оне четердесет цекинах шчо сам попу Јоку оставио, шчо ће ти бити за харач, и ако нађеш цернога сургуча, не заборави купити два комадића, в прочем Богу вас препоручујући остајем\n\nваш доброжелатељ\nвладика Петрович.\n\nна Цетиње,\nдекебра 3,\n1807.",
+    "text_en": "My dear Simo,\n\nI have signed all the letters, as well as the passport. You are to seal them there, both mine and Father Domentijan's. If you do not find the Russian brig at Herceg Novi, I think you will find other Russian ships in the Ragusan port of Gruž, and you may give Father Domentijan's letter to the senior captain of those ships, requesting him on my behalf to send it by the first opportunity to the gentleman vice-admiral and knight Senyavin. Greet General Lauriston warmly on my behalf. I trust in his justice, so that I should not be forced to submit a complaint to our most exalted court on account of the ships that were presented to me. Conduct yourself in everything harmoniously and properly, as is fitting. Let Sava give you, from those forty sequins I left with Priest Joko, what you will need for the levy; and if you find black sealing wax, do not forget to buy two small pieces. In all else, commending you to God, I remain\n\nyour well-wisher,\nBishop Petrović.\n\nAt Cetinje,\n3 December,\n1807.",
+    "translation_type": "machine",
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "source_title": "Јевто М. Миловић, „Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)“, Историски записи, год. III, књ. V, св. 4–6, Цетиње, 1950, стр. 224–244. стр. 227",
+    "source_collection_title": "Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)",
+    "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=4",
+    "facsimile_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=4",
+    "printed_pages": [
+      227
+    ],
+    "source_scope": "Complete official published letter; editorial commentary and footnote markers excluded, envelope text retained where published.",
+    "source_quality": "Text directly compared with the printed source pages. Milović explicitly states the historical documents were published in modernized orthography (p224). Original autograph not independently collated.",
+    "source_revision": {
+      "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf",
+      "raw_pdf_sha256": "452463a280d9b143ebe9c65a219ce643c65da58c525fd4d52e1d5cf18a0d8644",
+      "pdf_page_numbers": [
+        4
+      ],
+      "printed_pages": [
+        227
+      ]
+    },
+    "source_sha256": "63b3db80b1cacdcc554b1f9ed7d3709ea492054f668bd2433a703c4ec5dcf62c",
+    "rights_status": "historical-official-administrative-document",
+    "notes_sr": "Службено писмо црногорског митрополита и владара, према документарном издању из 1950. (стр. 224: приређивач наводи објављивање новом ортографијом). Државни архив у Задру, Miscellanea 34, збирка према уводу издања; појединачна сигнатура није наведена. Издвојен само ауторски документ.",
+    "notes_en": "Official administrative/diplomatic letter of the prince-bishop and ruler of Montenegro. Modernized spelling follows the 1950 documentary edition (explicit editorial statement p224). State Archive Zadar, Miscellanea 34 as collection stated in the introduction; specific item signature not documented. Authorial document only; modern editorial notes are excluded. Official documents: Montenegro Copyright Act art. 8, https://www.wipo.int/wipolex/en/legislation/details/22248; Serbia Copyright Act art. 6.",
+    "status": "extant",
+    "topics": [
+      "politics"
+    ],
+    "mentions": [],
+    "reply_to": null
+  },
+  {
+    "id": "petar-i-milovic-1810-03-24-zupljani-drobnjaci",
+    "group": "archive",
+    "resource": "edition",
+    "title": "Писмо: Петар I Петровић Његош → Жупљани и Дробњаци",
+    "sender_id": "petar-i-petrovic-njegos",
+    "sender_name_sr": "Петар I Петровић Његош",
+    "sender_name_en": "Petar I Petrović-Njegoš",
+    "recipient_id": "zupljani-drobnjaci",
+    "recipient_name_sr": "Жупљани и Дробњаци",
+    "recipient_name_en": "Župljani and Drobnjaci",
+    "date": "1810-03-24",
+    "date_label": "На Цетиње, марча 24, 1810.",
+    "date_certainty": "exact-as-printed",
+    "place_id": "cetinje",
+    "place_sr": "Цетиње",
+    "place_en": "Cetinje",
+    "lat": 42.3906,
+    "lon": 18.9142,
+    "place_certainty": "explicit-city",
+    "destination_id": null,
+    "destination_sr": null,
+    "destination_en": null,
+    "language": "sr",
+    "text_sr": "От нас владике Петра војводам, кнезовима, и осталијем главарима и старјешинам, и свијема Жупљанима и Дробњацима поздрав.\n\nРазумијући да међу вама слоге и послушанија нема, и да ви Жупљани, не хоћете ускоцима земљу Веризовићах дати како смо рекли, а ви Дробњаци такођер не хоћете заимово благо скупити како сте обећали, тога ради шиљем к вама мојега секретара Сима Орловића, кои ће ви на ријечи казат моје наредбе, и ако га не послушате како ви рече, ја ћу заисто промијенит моје мисли на други начин, зашчо видим да ви ни себе добра не желите, а камо ли да кога другога љубите, ево ви укратко пишем, јер ми је већ досадило писат и да сте здраво,\n\nНа Цетиње,\nмарча 24\n1810.\n\nВладика Петр.",
+    "text_en": "Greetings from us, Bishop Petar, to the voivodes, knezes and other chiefs and elders, and to all the Župljani and Drobnjaci.\n\nLearning that there is neither concord nor obedience among you, that you Župljani will not give the Uskoks the land of the Verizovići as we agreed, and that you Drobnjaci likewise will not collect the loaned funds as you promised, I am therefore sending to you my secretary Simo Orlović, who will tell you my orders by word of mouth. If you do not obey what he tells you, I shall assuredly alter my intentions in another direction, for I see that you wish no good even to yourselves, much less that you love anyone else. I write to you briefly, for I am weary of writing already; and fare well.\n\nAt Cetinje,\n24 March\n1810.\n\nBishop Petar.",
+    "translation_type": "machine",
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "source_title": "Јевто М. Миловић, „Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)“, Историски записи, год. III, књ. V, св. 4–6, Цетиње, 1950, стр. 224–244. стр. 228",
+    "source_collection_title": "Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)",
+    "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=5",
+    "facsimile_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=5",
+    "printed_pages": [
+      228
+    ],
+    "source_scope": "Complete official published letter; editorial commentary and footnote markers excluded, envelope text retained where published.",
+    "source_quality": "Text directly compared with the printed source pages. Milović explicitly states the historical documents were published in modernized orthography (p224). Original autograph not independently collated.",
+    "source_revision": {
+      "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf",
+      "raw_pdf_sha256": "452463a280d9b143ebe9c65a219ce643c65da58c525fd4d52e1d5cf18a0d8644",
+      "pdf_page_numbers": [
+        5
+      ],
+      "printed_pages": [
+        228
+      ]
+    },
+    "source_sha256": "2ee5b70c1a31e710f3f85b85491d65636fee4b348297a21b5542208333de5521",
+    "rights_status": "historical-official-administrative-document",
+    "notes_sr": "Службено писмо црногорског митрополита и владара, према документарном издању из 1950. (стр. 224: приређивач наводи објављивање новом ортографијом). Државни архив у Задру, Miscellanea 34, збирка према уводу издања; појединачна сигнатура није наведена. Издвојен само ауторски документ.",
+    "notes_en": "Official administrative/diplomatic letter of the prince-bishop and ruler of Montenegro. Modernized spelling follows the 1950 documentary edition (explicit editorial statement p224). State Archive Zadar, Miscellanea 34 as collection stated in the introduction; specific item signature not documented. Authorial document only; modern editorial notes are excluded. Official documents: Montenegro Copyright Act art. 8, https://www.wipo.int/wipolex/en/legislation/details/22248; Serbia Copyright Act art. 6.",
+    "status": "extant",
+    "topics": [
+      "politics"
+    ],
+    "mentions": [],
+    "reply_to": null
+  },
+  {
+    "id": "petar-i-milovic-1810-04-01-bjelopavlici-pjesivci",
+    "group": "archive",
+    "resource": "edition",
+    "title": "Писмо: Петар I Петровић Његош → Бјелопавлићи и Пјешивци",
+    "sender_id": "petar-i-petrovic-njegos",
+    "sender_name_sr": "Петар I Петровић Његош",
+    "sender_name_en": "Petar I Petrović-Njegoš",
+    "recipient_id": "bjelopavlici-pjesivci",
+    "recipient_name_sr": "Бјелопавлићи и Пјешивци",
+    "recipient_name_en": "Bjelopavlići and Pješivci",
+    "date": "1810-04-01",
+    "date_label": "На Цетиње, априла 1, 1810.",
+    "date_certainty": "exact-as-printed",
+    "place_id": "cetinje",
+    "place_sr": "Цетиње",
+    "place_en": "Cetinje",
+    "lat": 42.3906,
+    "lon": 18.9142,
+    "place_certainty": "explicit-city",
+    "destination_id": null,
+    "destination_sr": null,
+    "destination_en": null,
+    "language": "sr",
+    "text_sr": "От нас владике Петра благородној господи главарима и старјешинам и свијема Бјелопавлићима и Пјешивцима љубезни поздрав.\n\nЕто шиљем тамо мојега секретара Сима Орловића, којему сам наредио да види како се владате, и да с главарима уједно разбере, и ради смирит све оне зачепице с коијех би се међу вама могла која смутња догодити, такођер и за оне које су противне нашему и турскоме миру, да видите, зашчо ја с Турцима от Скендерије держим и держаћу тверди и непоколебими мир, како сам ви и приђе писа, него пазите да не буде зачепице с ваше стране учињено, и живите међу собом у љубав и у слогу а с Турци више реченијема у мир, и што ви Симо рече, послушате га.\n\nВ прочем јесам ваш доброжелатељ\n\nНа Цетиње,\nаприла 1\n1810.\n\nВладика Петр.\n\n[На полеђини стоји: „Благородној господи главарима и старјешинама и свијема Бјелопавлићима и Пјешивцима на прочитаније“.]",
+    "text_en": "From us, Bishop Petar, cordial greetings to the noble gentlemen, the chiefs and elders, and all the Bjelopavlići and Pješivci.\n\nI am sending there my secretary Simo Orlović, whom I have ordered to see how you conduct yourselves, to enquire in concert with the chiefs, and to settle all the disputes from which any disturbance among you might arise, including those contrary to the peace between us and the Turks. See to it, for I maintain and shall maintain a firm and unwavering peace with the Turks of Scutari, as I have written to you before. Take care that no dispute is provoked on your side, and live amongst yourselves in love and concord and with the aforementioned Turks in peace; and whatever Simo tells you, obey him.\n\nIn all else I am your well-wisher,\n\nAt Cetinje,\n1 April\n1810.\n\nBishop Petar.\n\n[On the reverse: 'For reading to the noble gentlemen, chiefs and elders, and all the Bjelopavlići and Pješivci.']",
+    "translation_type": "machine",
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "source_title": "Јевто М. Миловић, „Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)“, Историски записи, год. III, књ. V, св. 4–6, Цетиње, 1950, стр. 224–244. стр. 228",
+    "source_collection_title": "Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)",
+    "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=5",
+    "facsimile_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=5",
+    "printed_pages": [
+      228
+    ],
+    "source_scope": "Complete official published letter; editorial commentary and footnote markers excluded, envelope text retained where published.",
+    "source_quality": "Text directly compared with the printed source pages. Milović explicitly states the historical documents were published in modernized orthography (p224). Original autograph not independently collated.",
+    "source_revision": {
+      "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf",
+      "raw_pdf_sha256": "452463a280d9b143ebe9c65a219ce643c65da58c525fd4d52e1d5cf18a0d8644",
+      "pdf_page_numbers": [
+        5
+      ],
+      "printed_pages": [
+        228
+      ]
+    },
+    "source_sha256": "d8ba16e6c97e289a8fbb185805f5d725472e6b6dc49ccd9f0b4706df80278bd3",
+    "rights_status": "historical-official-administrative-document",
+    "notes_sr": "Службено писмо црногорског митрополита и владара, према документарном издању из 1950. (стр. 224: приређивач наводи објављивање новом ортографијом). Државни архив у Задру, Miscellanea 34, збирка према уводу издања; појединачна сигнатура није наведена. Издвојен само ауторски документ.",
+    "notes_en": "Official administrative/diplomatic letter of the prince-bishop and ruler of Montenegro. Modernized spelling follows the 1950 documentary edition (explicit editorial statement p224). State Archive Zadar, Miscellanea 34 as collection stated in the introduction; specific item signature not documented. Authorial document only; modern editorial notes are excluded. Official documents: Montenegro Copyright Act art. 8, https://www.wipo.int/wipolex/en/legislation/details/22248; Serbia Copyright Act art. 6.",
+    "status": "extant",
+    "topics": [
+      "politics"
+    ],
+    "mentions": [],
+    "reply_to": null
+  },
+  {
+    "id": "petar-i-milovic-1817-08-23-suppe",
+    "group": "archive",
+    "resource": "edition",
+    "title": "Писмо: Петар I Петровић Његош → Господин фон Супе, бококоторски окружни поглавар",
+    "sender_id": "petar-i-petrovic-njegos",
+    "sender_name_sr": "Петар I Петровић Његош",
+    "sender_name_en": "Petar I Petrović-Njegoš",
+    "recipient_id": "suppe-kotor-district",
+    "recipient_name_sr": "Господин фон Супе, бококоторски окружни поглавар",
+    "recipient_name_en": "Mr von Suppe, district governor of the Bay of Kotor",
+    "date": "1817-08-23",
+    "date_label": "Цетиње августа 23. (септембра 4) дња 1817.",
+    "date_certainty": "dual-date-as-printed",
+    "place_id": "cetinje",
+    "place_sr": "Цетиње",
+    "place_en": "Cetinje",
+    "lat": 42.3906,
+    "lon": 18.9142,
+    "place_certainty": "explicit-city",
+    "destination_id": "kotor",
+    "destination_sr": "Котор",
+    "destination_en": "Kotor",
+    "language": "sr",
+    "text_sr": "[Копија]\n\nЦесаро Краљевскому Бококоторском окружном војводи и Гуверниал. Совјетнику Господину от Суппе.\n\nБудући да сам держао у особитој помни ради земље у Лозници и нијесам преминуо обије (sic!) Народњем собранију за не претставит му разсужденије ваше прописане разлоге ради истог питања.\n\nВаше високоблагородие моћи ће у обширни отговор народни овде приложени у точној копии, уникнути с духом правичности вашом и омирисати истину овога предмета.\n\nЗа праведну подпору овога вида мене зазивље обшче народни збор приложити вам копију вјерно преписану учињеног документа от года сотворенија свиета 6990 међу блаженопочившим владјетелним књазем черногорским Иваном Черноевичем и властелом которском поради ондашње границе с Церном Гором и Боком. — Обшче народни збор такођер позивље ме за 1763 год — поради Лознице, коег года добро опомињем се и содержание народњег објасненија за исту Лозницу како за год 1763 и тако и за случај 1795 года маја 10го дња — с тому по чистој совјести безпристрастно у дужности духовного званија моего осведочити дужан сам. — Ја се такођер позивљем на карту топографику која је штампана с позвољением и одобрением своего правитељства и коју обиљежавам како ниже сљедуе: Nuova Carta Topografica delle Bocche di Cattaro, Monte negro, e parte dell’ Albania delineata dal Sigr. C. T. S. Venezia 1785. Per Lodovico Furlanetto sopra il Ponte de Baretteri con Privilegio dell’ Ecco Senato.\n\nОва означена Карта Топографика содержава у себи конфине церногорске испод планинах, кое је бивша республика венецијанска свеђер признавала и кое у свим бившим правител. до сада у Боки сокранени су они у невредимости и признавани по мјестима кое овај народ и сада притјажава и ужива временима сазријевша мјеста погранична и границе. Не остае ми даклен сада друго кроме све позиве овога народа и отзиве мое ослонитих великодушним мислима и разабрању всепресвјетљејшаго австријскаго императорскаго Двора, кое сам величествености правде његове отдавати дужан и с досто должнејшим високопочитан. моим пребивати.\n\nЧерногорски митроп.\nПетр Петрович.\n\nЦетиње августа 23. (септембра 4) дња 1817.\n\n[При дну: Сочињено сие от колежского асесора С. Орловича.]",
+    "text_en": "[Copy]\n\nTo the Imperial and Royal district governor of the Bay of Kotor and gubernial councillor, Mr von Suppe.\n\nHaving kept the matter of the land in Loznica especially in mind, I did not omit either [sic] National Assembly, so as not to fail to present to it for consideration the reasons you set forth concerning that question.\n\nYour High Nobility will be able, in the extensive reply of the people, enclosed here in an accurate copy, to penetrate with your spirit of justice and discern the truth of this matter.\n\nIn just support of this view, the General National Assembly calls upon me to annex for you a faithfully transcribed copy of a document concluded in the year 6990 from the creation of the world between the late ruling Prince of Montenegro, Ivan Crnojević, and the nobility of Kotor, concerning the boundary of Montenegro and the Bay at that time. The General National Assembly likewise calls me to testify concerning the year 1763 in the matter of Loznica, a year that I remember well, and I am bound, in good conscience and impartially, in fulfilment of the duty of my spiritual office, to attest the substance of the people's explanation concerning that same Loznica, both for the year 1763 and for the occurrence on 10 May 1795. I also refer to a topographical map, printed with the permission and approval of its government, which I identify as follows: Nuova Carta Topografica delle Bocche di Cattaro, Monte negro, e parte dell’ Albania delineata dal Sigr. C. T. S. Venezia 1785. Per Lodovico Furlanetto sopra il Ponte de Baretteri con Privilegio dell’ Ecco Senato.\n\nThis aforesaid topographical map contains the Montenegrin boundaries below the mountains, which the former Venetian Republic always recognised, and which under all former governments in the Bay have been preserved inviolate up to the present and recognised according to the places that this people still possesses and enjoys, its long-established borderlands and boundaries. Nothing therefore remains to me now but to entrust all the appeals of this people and my own representations to the magnanimous considerations and judgment of the most illustrious Austrian Imperial Court, to the majesty of whose justice I am obliged to render due homage, and to remain with my most fitting and profound respect.\n\nMetropolitan of Montenegro,\nPetar Petrović.\n\nCetinje, 23 August (4 September) 1817.\n\n[At the foot: This was composed by Collegiate Assessor S. Orlović.]",
+    "translation_type": "machine",
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "source_title": "Јевто М. Миловић, „Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)“, Историски записи, год. III, књ. V, св. 4–6, Цетиње, 1950, стр. 224–244. стр. 243, 244",
+    "source_collection_title": "Писма Петра I Петровића Његоша (Исписи из Државног архива у Задру)",
+    "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=20",
+    "facsimile_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf#page=20",
+    "printed_pages": [
+      243,
+      244
+    ],
+    "source_scope": "Complete official published letter; editorial commentary and footnote markers excluded, envelope text retained where published.",
+    "source_quality": "Text directly compared with the printed source pages. Milović explicitly states the historical documents were published in modernized orthography (p224). Original autograph not independently collated.",
+    "source_revision": {
+      "source_url": "https://istorijskizapisi.me/wp-content/uploads/2022/01/MILOVIC-Pisma-Petra-I-Petrovica-Njegosa.pdf",
+      "raw_pdf_sha256": "452463a280d9b143ebe9c65a219ce643c65da58c525fd4d52e1d5cf18a0d8644",
+      "pdf_page_numbers": [
+        20,
+        21
+      ],
+      "printed_pages": [
+        243,
+        244
+      ]
+    },
+    "source_sha256": "4f45388fef542550db34f6ea52a277d6164740db6eba6852fa3eeb31b8de6a92",
+    "rights_status": "historical-official-administrative-document",
+    "notes_sr": "Службено писмо црногорског митрополита и владара, према документарном издању из 1950. (стр. 224: приређивач наводи објављивање новом ортографијом). Државни архив у Задру, Miscellanea 34, збирка према уводу издања; појединачна сигнатура није наведена. Издвојен само ауторски документ.",
+    "notes_en": "Official administrative/diplomatic letter of the prince-bishop and ruler of Montenegro. Modernized spelling follows the 1950 documentary edition (explicit editorial statement p224). State Archive Zadar, Miscellanea 34 as collection stated in the introduction; specific item signature not documented. Authorial document only; modern editorial notes are excluded. Official documents: Montenegro Copyright Act art. 8, https://www.wipo.int/wipolex/en/legislation/details/22248; Serbia Copyright Act art. 6.",
+    "status": "extant",
+    "topics": [
+      "politics"
+    ],
+    "mentions": [],
+    "reply_to": null,
+    "destination_lat": 42.4247,
+    "destination_lon": 18.7712,
+    "source_type": "copy",
+    "source_drafter": "С. Орлович"
   }
 ]

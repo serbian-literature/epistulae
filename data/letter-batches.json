@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "count": 2744,
   "batches": [
     {
@@ -463,6 +463,13 @@
     {
       "path": "data/translations-overnight-manual01.json",
       "count": 18,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-overnight-root01.json",
+      "count": 37,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
