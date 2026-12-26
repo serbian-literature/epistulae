@@ -49,3 +49,7 @@
 .ep-parallel .ep-margin-para{padding-inline-end:2.15rem!important}
 .ep-pair-choice{min-width:0;max-width:100%}
 @media(max-width:600px){.ep-margin-modes{opacity:1}.ep-margin-para{padding-inline-end:2rem!important}.ep-margin-modes button{min-width:25px;min-height:28px;font-size:10px}.ep-parallel .ep-margin-para{padding-inline-end:1.8rem!important}}
+/* Reserve the actual controls' height; short paragraphs must not overlap adjacent buttons. */
+.ep-margin-para{min-height:2.1rem}
+.ep-margin-para:has(.ep-margin-modes button:nth-child(2)){min-height:4.1rem}
+.ep-margin-para:has(.ep-margin-modes button:nth-child(3)){min-height:6.15rem}
