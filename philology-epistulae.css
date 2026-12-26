@@ -40,3 +40,12 @@
  .ep-parallel-scroll{scrollbar-gutter:auto}
  .ep-parallel-proportional>div+div,.ep-parallel-aligned .ep-parallel-p:nth-child(even){padding-inline-start:.5rem}
 }
+
+.ep-margin-para{position:relative;padding-inline-end:3rem!important;min-width:0}
+.ep-margin-modes{position:absolute;inset-block-start:.25rem;inset-inline-end:0;display:flex;flex-direction:column;gap:.25rem;opacity:.65;user-select:none}
+.ep-margin-para:hover .ep-margin-modes,.ep-margin-para:focus-within .ep-margin-modes{opacity:1}
+.ep-margin-modes button{font:600 11px/1 system-ui,sans-serif;color:var(--plum);background:var(--ivory);min-width:28px;min-height:28px;padding:3px;border:1px solid var(--line);border-radius:5px}
+.ep-margin-modes button:hover,.ep-margin-modes button:focus-visible{background:var(--plum);color:white}
+.ep-parallel .ep-margin-para{padding-inline-end:2.15rem!important}
+.ep-pair-choice{min-width:0;max-width:100%}
+@media(max-width:600px){.ep-margin-modes{opacity:1}.ep-margin-para{padding-inline-end:2rem!important}.ep-margin-modes button{min-width:25px;min-height:28px;font-size:10px}.ep-parallel .ep-margin-para{padding-inline-end:1.8rem!important}}
