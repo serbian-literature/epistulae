@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "count": 2757,
   "batches": [
     {
@@ -536,7 +536,7 @@
       "validation": "source_sha256"
     },
     {
-      "path": "data/translations-vuk-20261227-recovery5c.json",
+      "path": "data/translations-vuk-20261227-2100-5.json",
       "count": 5,
       "translator": "ChatGPT",
       "type": "machine",
@@ -552,6 +552,13 @@
     {
       "path": "data/translations-vuk-20261227-evening8.json",
       "count": 8,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-20261227-2100-5.json",
+      "count": 5,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
