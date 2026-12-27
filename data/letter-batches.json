@@ -1,6 +1,6 @@
 {
-  "version": 40,
-  "count": 2752,
+  "version": 41,
+  "count": 2757,
   "batches": [
     {
       "path": "data/letters.json",
@@ -295,6 +295,12 @@
       "encoding": "gzip",
       "count": 8,
       "source": "Njegoš, 1926 printed edition, nos. 192–193; official original diplomatic letters, SANU volume I.2, nos. 28, 32, 33, 35, 37, 39."
+    },
+    {
+      "path": "data/batches/frus-1917-1921-5.json.gz",
+      "encoding": "gzip",
+      "count": 5,
+      "source": "Official FRUS TEI diplomatic documents: 1918 Supplement 1 v.I #817, Supplement 2 #745, 1919 v.II #834, 1921 v.II #807–808; full printed English witness and Serbian translations."
     }
   ],
   "translations": [
