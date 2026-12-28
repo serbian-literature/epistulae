@@ -305,3 +305,4 @@ header .mast .brand .brand-icon{--initial:url("sl.svg?v=6");width:36px;height:42
 .letter-year-range input{width:5.4rem;max-width:100%;box-sizing:border-box}
 #year-error{color:#b43636;flex-basis:100%;font-size:.8rem}
 #year-error:empty{display:none}
+.community-chip{display:inline-flex;gap:.45rem;align-items:center;padding:.55rem .75rem;text-align:left;cursor:pointer;border:1px solid currentColor;background:transparent;border-radius:.4rem}.community-chip i{width:.8rem;height:.8rem;border-radius:50%;display:inline-block}.bridge-help{display:inline-block;margin:0 0 .6rem}.atlas-panel .bridge-help summary{cursor:pointer}.time-head [data-time-all]{margin-left:.4rem}
