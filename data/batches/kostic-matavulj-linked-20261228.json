@@ -1,0 +1,182 @@
+[
+  {
+    "id": "doc-laza-kostic-simo-matavulj-petrarch-lms474",
+    "title": "Писмо: Лаза Костић → Симо Матавуљ (Петрарка)",
+    "group": "kostic-matavulj-bibliographic",
+    "resource": "bibliographic-record",
+    "sender_id": "laza-kostic",
+    "sender_name_sr": "Лаза Костић",
+    "sender_name_en": "Laza Kostić",
+    "recipient_id": "simo-matavulj",
+    "recipient_name_sr": "Симо Матавуљ",
+    "recipient_name_en": "Simo Matavulj",
+    "date": null,
+    "date_label": "1899–1900?",
+    "date_certainty": "approximate range; exact date not established",
+    "source_title": "Лаза Костић, Писма Лазе Костића Симу Матавуљу, Летопис Матице српске 386/6 (1960), стр. 464–502.",
+    "source_url": "http://dirikum.org.rs/1009/1/Poezija%20i%20poeticka%20nacela%20Laze%20Kostica.pdf#page=295",
+    "status": "linked",
+    "topics": [
+      "literature"
+    ],
+    "mentions": [],
+    "printed_pages": [
+      "474"
+    ],
+    "notes_sr": "Корнелије Квас, „Петраркизам и религиозност песме Santa Maria della Salute Лазе Костића“, у зборнику Поезија и поетичка начела Лазе Костића (ИКУМ, 2024), стр. 295, фуснота 1, бележи засебно писмо у којем Костић тражи Петраркино дело; приближно датовање 1899–1900 ослоњено је на Светозара Бркића. Само библиографски запис: целовито писмо није пронађено у провереном дигиталном извору са разрешеним правима објављивања.",
+    "notes_en": "Kornelije Kvas, ‘Petrarchism and religiosity in Laza Kostić’s Santa Maria della Salute’, in Poezija i poetička načela Laze Kostića (IKUM, 2024), p. 295 n.1, identifies a separate letter requesting Petrarch’s work; his approximate 1899–1900 dating follows Svetozar Brkić. Bibliographic record only: no complete letter from a verified digital source cleared for republication has been located.",
+    "text_sr": "",
+    "text_en": "",
+    "language": null,
+    "reply_to": null,
+    "rights_status": "republication-not-cleared",
+    "additional_sources": [
+      {
+        "url": "https://istorijskizapisi.me/wp-content/uploads/2021/11/JOVOVIC-Bibliografija-Zapisa-i-Istorijskih-zapisa.pdf#page=89",
+        "title_sr": "Библиографија Записа: четири Костићева писма Матавуљу, 1931, стр. 357–359 (идентитет са овим писмом није утврђен)",
+        "title_en": "Zapisi bibliography: four Kostić letters to Matavulj, 1931, pp. 357–359 (identity with this item unestablished)"
+      }
+    ]
+  },
+  {
+    "id": "doc-laza-kostic-simo-matavulj-dante-lms475",
+    "title": "Писмо: Лаза Костић → Симо Матавуљ (Данте и Петрарка)",
+    "group": "kostic-matavulj-bibliographic",
+    "resource": "bibliographic-record",
+    "sender_id": "laza-kostic",
+    "sender_name_sr": "Лаза Костић",
+    "sender_name_en": "Laza Kostić",
+    "recipient_id": "simo-matavulj",
+    "recipient_name_sr": "Симо Матавуљ",
+    "recipient_name_en": "Simo Matavulj",
+    "date": null,
+    "date_label": "1899–1900?",
+    "date_certainty": "approximate range; exact date not established",
+    "source_title": "Лаза Костић, Писма Лазе Костића Симу Матавуљу, Летопис Матице српске 386/6 (1960), стр. 464–502.",
+    "source_url": "http://dirikum.org.rs/1009/1/Poezija%20i%20poeticka%20nacela%20Laze%20Kostica.pdf#page=295",
+    "status": "linked",
+    "topics": [
+      "literature"
+    ],
+    "mentions": [],
+    "printed_pages": [
+      "475"
+    ],
+    "notes_sr": "Квас, нав. рад, стр. 295, фуснота 2, разликује ово писмо од претходног. Костић тражи изводе из италијанске поезије о Беатричи, Лаури и уздаху. Само библиографски запис: целовито писмо није пронађено у провереном дигиталном извору са разрешеним правима објављивања.",
+    "notes_en": "Kvas, cited study, p. 295 n.2, distinguishes this letter from the preceding item. Kostić asks for Italian verse concerning Beatrice, Laura and the sigh. Bibliographic record only: no complete letter from a verified digital source cleared for republication has been located.",
+    "text_sr": "",
+    "text_en": "",
+    "language": null,
+    "reply_to": null,
+    "rights_status": "republication-not-cleared",
+    "additional_sources": [
+      {
+        "url": "https://istorijskizapisi.me/wp-content/uploads/2021/11/JOVOVIC-Bibliografija-Zapisa-i-Istorijskih-zapisa.pdf#page=89",
+        "title_sr": "Библиографија Записа: четири Костићева писма Матавуљу, 1931, стр. 357–359 (идентитет са овим писмом није утврђен)",
+        "title_en": "Zapisi bibliography: four Kostić letters to Matavulj, 1931, pp. 357–359 (identity with this item unestablished)"
+      }
+    ]
+  },
+  {
+    "id": "doc-laza-kostic-simo-matavulj-1902-05-zmaj",
+    "title": "Писмо: Лаза Костић → Симо Матавуљ (књига о Змају)",
+    "group": "kostic-matavulj-bibliographic",
+    "resource": "bibliographic-record",
+    "sender_id": "laza-kostic",
+    "sender_name_sr": "Лаза Костић",
+    "sender_name_en": "Laza Kostić",
+    "recipient_id": "simo-matavulj",
+    "recipient_name_sr": "Симо Матавуљ",
+    "recipient_name_en": "Simo Matavulj",
+    "date": "1902-05",
+    "date_label": "крај маја 1902.",
+    "date_certainty": "month-only; late May reported by researcher",
+    "source_title": "Милан Степановић, Сомборске нити Лазе Костића, Сомбор, 2007.",
+    "source_url": "https://www.researchgate.net/publication/304898162_SOMBORSKE_NITI_LAZE_KOSTICA",
+    "status": "linked",
+    "topics": [
+      "literature"
+    ],
+    "mentions": [],
+    "printed_pages": [
+      "43"
+    ],
+    "notes_sr": "Степановић бележи писмо из краја маја 1902. године које се односи на претплатнике Костићеве књиге о Змају. Изворно издање писма и тачан дан још нису утврђени. Само библиографски запис: целовито писмо није пронађено у провереном дигиталном извору са разрешеним правима објављивања.",
+    "notes_en": "Stepanović identifies a letter written in late May 1902 concerning subscriptions to Kostić’s book on Zmaj. The original edition and exact day are not established. Bibliographic record only: no complete letter from a verified digital source cleared for republication has been located.",
+    "text_sr": "",
+    "text_en": "",
+    "language": null,
+    "reply_to": null,
+    "rights_status": "republication-not-cleared"
+  },
+  {
+    "id": "doc-simo-matavulj-laza-kostic-1904-12-03",
+    "title": "Писмо: Симо Матавуљ → Лаза Костић (Бодулица)",
+    "group": "kostic-matavulj-bibliographic",
+    "resource": "bibliographic-record",
+    "sender_id": "simo-matavulj",
+    "sender_name_sr": "Симо Матавуљ",
+    "sender_name_en": "Simo Matavulj",
+    "recipient_id": "laza-kostic",
+    "recipient_name_sr": "Лаза Костић",
+    "recipient_name_en": "Laza Kostić",
+    "date": "1904-12-03",
+    "date_label": "3. децембар 1904.",
+    "date_certainty": "exact date reported by published study; calendar unspecified",
+    "source_title": "Симо Матавуљ, Преписка, Сабрана дела VII, прир. Голуб Добрашиновић, Београд–Загреб, 2009, стр. 444.",
+    "source_url": "https://literaryworkshopkordun.com/cirilica/strana/2356/simo-matavulj-i-boka-kotorska",
+    "status": "linked",
+    "topics": [
+      "literature"
+    ],
+    "mentions": [],
+    "printed_pages": [
+      "444"
+    ],
+    "notes_sr": "Студија „Симо Матавуљ и Бока Которска“, фуснота 16, наводи писмо из Београда о Костићевом нацрту драматизације Матавуљеве приповетке Бодулица. Наведен је само део писма; календар није проверен. Само библиографски запис: целовито писмо није пронађено у провереном дигиталном извору са разрешеним правима објављивања.",
+    "notes_en": "The study ‘Simo Matavulj and the Bay of Kotor’, n.16, identifies the letter from Belgrade about Kostić’s dramatic outline for Matavulj’s short story Bodulica. The study quotes only part of the letter; its calendar has not been checked. Bibliographic record only: no complete letter from a verified digital source cleared for republication has been located.",
+    "text_sr": "",
+    "text_en": "",
+    "language": null,
+    "reply_to": null,
+    "rights_status": "republication-not-cleared",
+    "place_id": "belgrade",
+    "place_sr": "Београд",
+    "place_en": "Belgrade",
+    "lat": 44.8176,
+    "lon": 20.4633,
+    "place_certainty": "reported-by-study"
+  },
+  {
+    "id": "doc-laza-kostic-simo-matavulj-1906-01-predic",
+    "title": "Писмо: Лаза Костић → Симо Матавуљ (портрет)",
+    "group": "kostic-matavulj-bibliographic",
+    "resource": "bibliographic-record",
+    "sender_id": "laza-kostic",
+    "sender_name_sr": "Лаза Костић",
+    "sender_name_en": "Laza Kostić",
+    "recipient_id": "simo-matavulj",
+    "recipient_name_sr": "Симо Матавуљ",
+    "recipient_name_en": "Simo Matavulj",
+    "date": "1906-01",
+    "date_label": "јануар 1906.",
+    "date_certainty": "month-only; month reported by researcher",
+    "source_title": "Милан Степановић, Сомборске нити Лазе Костића, Сомбор, 2007.",
+    "source_url": "https://www.researchgate.net/publication/304898162_SOMBORSKE_NITI_LAZE_KOSTICA",
+    "status": "linked",
+    "topics": [
+      "literature"
+    ],
+    "mentions": [],
+    "printed_pages": [
+      "52"
+    ],
+    "notes_sr": "Степановић, стр. 52, бележи писмо из јануара 1906. у вези са исплатом Урошу Предићу за планирани портрет Ленке Дунђерски. Изворно издање писма и тачан дан још нису утврђени. Само библиографски запис: целовито писмо није пронађено у провереном дигиталном извору са разрешеним правима објављивања.",
+    "notes_en": "Stepanović, p. 52, identifies a letter of January 1906 concerning the payment to Uroš Predić for a planned portrait of Lenka Dunđerski. The original edition and exact day are not established. Bibliographic record only: no complete letter from a verified digital source cleared for republication has been located.",
+    "text_sr": "",
+    "text_en": "",
+    "language": null,
+    "reply_to": null,
+    "rights_status": "republication-not-cleared"
+  }
+]

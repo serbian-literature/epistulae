@@ -302,7 +302,12 @@
     "image": "assets/portraits/laza-kostic.jpg",
     "image_source": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Pesnik_Laza_Kosti%C4%87%2C_GMS.png",
     "image_credit": "Uroš Predić, portret Laze Kostića, Galerija Matice srpske",
-    "image_credit_en": "Uroš Predić, portrait of Laza Kostić, Gallery of Matica Srpska"
+    "image_credit_en": "Uroš Predić, portrait of Laza Kostić, Gallery of Matica Srpska",
+    "born": 1841,
+    "died": 1910,
+    "bio_sr": "Лаза Костић био је песник, драмски писац и правник. Докторирао је право у Пешти, предавао у гимназији и радио као градски бележник и сенатор у Новом Саду. Постао је члан Српског ученог друштва 1883, а редовни члан Српске краљевске академије 1909.",
+    "bio_en": "Laza Kostić was a poet, playwright and lawyer. He earned a doctorate in law in Pest, taught at a secondary school, and served as municipal notary and senator in Novi Sad. He joined the Serbian Learned Society in 1883 and became a full member of the Serbian Royal Academy in 1909.",
+    "source_url": "https://www.sanu.ac.rs/clan/kostic-laza/"
   },
   {
     "id": "ilarion-ruvarac",
@@ -669,5 +674,17 @@
     "bio_sr": "Чарлс Еванс Хјуз био је амерички правник и државник. Био је судија Врховног суда, кандидат за председника САД 1916. године и државни секретар од 1921. до 1925. године.",
     "bio_en": "Charles Evans Hughes was an American lawyer and statesman. He served as a Supreme Court justice, ran for the U.S. presidency in 1916, and served as Secretary of State from 1921 to 1925.",
     "source_url": "https://history.state.gov/departmenthistory/people/hughes-charles-evans"
+  },
+  {
+    "id": "simo-matavulj",
+    "born": 1852,
+    "died": 1908,
+    "image": "/theoria/art/authors/simo-matavulj.png",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Simo_Matavulj_1898_Th._Mayerhofer.png",
+    "image_credit": "Теодор Мајерхофер, Ђуро Шурмин, Povjest književnosti hrvatske i srpske (1898), стр. 297.",
+    "image_credit_en": "Theodor Mayerhofer, Đuro Šurmin, Povjest književnosti hrvatske i srpske (1898), p. 297.",
+    "bio_sr": "Симо Матавуљ, рођен у Шибенику, био је приповедач, романописац и професор. Радио је као професор гимназије и чиновник пресбироа; Српска краљевска академија изабрала га је за редовног члана Академије уметности 1904.",
+    "bio_en": "Simo Matavulj, born in Šibenik, was a short-story writer, novelist and teacher. He taught at a secondary school and worked in the press bureau; in 1904 he was elected a full member of the Serbian Royal Academy's Academy of Arts.",
+    "source_url": "https://www.sanu.ac.rs/clan/matavulj-simo/"
   }
 ]

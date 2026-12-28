@@ -1,6 +1,6 @@
 {
-  "version": 71,
-  "count": 2757,
+  "version": 72,
+  "count": 2762,
   "batches": [
     {
       "path": "data/letters.json",
@@ -301,6 +301,12 @@
       "encoding": "gzip",
       "count": 5,
       "source": "Official FRUS TEI diplomatic documents: 1918 Supplement 1 v.I #817, Supplement 2 #745, 1919 v.II #834, 1921 v.II #807–808; full printed English witness and Serbian translations."
+    },
+    {
+      "path": "data/batches/kostic-matavulj-linked-20261228.json",
+      "encoding": "json",
+      "count": 5,
+      "source": "Five bibliographically attested letters in the Kostić–Matavulj correspondence; linked records only, no hosted original or translation."
     }
   ],
   "translations": [
