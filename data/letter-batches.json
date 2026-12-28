@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "count": 2757,
   "batches": [
     {
@@ -678,6 +678,13 @@
     {
       "path": "data/translations-vuk-20261228-0250-37.json",
       "count": 37,
+      "translator": "ChatGPT",
+      "type": "machine",
+      "validation": "source_sha256"
+    },
+    {
+      "path": "data/translations-vuk-20261228-0310-36.json",
+      "count": 36,
       "translator": "ChatGPT",
       "type": "machine",
       "validation": "source_sha256"
