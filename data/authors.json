@@ -686,5 +686,18 @@
     "bio_sr": "Симо Матавуљ, рођен у Шибенику, био је приповедач, романописац и професор. Радио је као професор гимназије и чиновник пресбироа; Српска краљевска академија изабрала га је за редовног члана Академије уметности 1904.",
     "bio_en": "Simo Matavulj, born in Šibenik, was a short-story writer, novelist and teacher. He taught at a secondary school and worked in the press bureau; in 1904 he was elected a full member of the Serbian Royal Academy's Academy of Arts.",
     "source_url": "https://www.sanu.ac.rs/clan/matavulj-simo/"
+  },
+  {
+    "id": "jovan-plamenac",
+    "born": 1879,
+    "died": 1944,
+    "image": "assets/portraits/jovan-plamenac.jpg",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Jovan_S._Plamenac.jpg",
+    "image_credit": "Непознати фотограф, 1914–1916; Влада Црне Горе / Wikimedia Commons (јавно добро).",
+    "image_credit_en": "Unknown photographer, 1914–1916; Government of Montenegro / Wikimedia Commons (public domain).",
+    "bio_sr": "Јован С. Пламенац (1879–1944), политичар, био је председник Црногорске народне скупштине и министар просвете и унутрашњих дела. Од фебруара 1919. до јуна 1921. руководио је црногорском владом у емиграцији.",
+    "bio_en": "Jovan S. Plamenac (1879–1944) was a politician, president of the Montenegrin National Assembly, and minister of education and internal affairs. From February 1919 to June 1921 he headed Montenegro’s government in exile.",
+    "source_url": "https://www.skupstina.me/en/presidents/jovan-plamenac",
+    "additional_source_url": "https://leks.canu.ac.me/web/ldcg.php?OID=2879"
   }
 ]

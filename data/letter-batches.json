@@ -1,6 +1,6 @@
 {
-  "version": 72,
-  "count": 2762,
+  "version": 73,
+  "count": 2763,
   "batches": [
     {
       "path": "data/letters.json",
@@ -307,6 +307,12 @@
       "encoding": "json",
       "count": 5,
       "source": "Five bibliographically attested letters in the Kostić–Matavulj correspondence; linked records only, no hosted original or translation."
+    },
+    {
+      "path": "data/batches/frus-plamenac-1921-904.json.gz",
+      "encoding": "gzip",
+      "count": 1,
+      "source": "Official public-domain FRUS 1921 volume II, document 904; full English documentary witness and Serbian translation."
     }
   ],
   "translations": [
