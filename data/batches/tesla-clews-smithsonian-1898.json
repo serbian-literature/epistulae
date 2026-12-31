@@ -1,0 +1,58 @@
+[
+  {
+    "id": "smithsonian-tesla-1898-01-16-clews",
+    "group": "archive",
+    "resource": "scan",
+    "title": "Писмо: Никола Тесла → госпођица Клуз (Clews)",
+    "sender_id": "nikola-tesla",
+    "sender_name_sr": "Никола Тесла",
+    "sender_name_en": "Nikola Tesla",
+    "recipient_id": "miss-clews",
+    "recipient_name_sr": "Госпођица Клуз (Clews)",
+    "recipient_name_en": "Miss Clews (given name not stated)",
+    "date": "1898-01-16",
+    "date_label": "Jan. 16 1898",
+    "date_certainty": "exact-as-written",
+    "place_id": "new-york",
+    "place_sr": "Њујорк",
+    "place_en": "New York",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "place_certainty": "as-written",
+    "destination_id": null,
+    "destination_sr": null,
+    "destination_en": null,
+    "language": "en",
+    "source_language": "en",
+    "text_original": "New York, Jan. 16 1898\n\nDear Miss Clews,\n\nI have not forgotten our pleasant excursion with the Corbies two years ago and the interest you manifested in some of my ideas. These I am better able to illustrate by demonstrations in my laboratory than to express in words, and hoping that your interest has not died out I venture to extend to you this cordial invitation to witness some of my experiments in my laboratory this evening. I have a party of mutual friends (Mrs. and Mr. Mc Vickar, the Misses V. Fair and K. Duer and Mess. C. Mackay and R. Ronalds) to dine with me at the Waldorf at eight o clock and to visit my laboratory afterwards.\n\nYour presence would greatly add to the pleasures of the evening and knowing from our conversation the interest you have in scientific subjects I believe that you will eventually consider the evening well spent.\n\nKindly oblige by answering either by telephone 299 Spring or by note to 46 East Houston St.\n\nIn the agreeable expectation I remain yours sincerely\n\nN. Tesla.",
+    "text_sr": null,
+    "text_en": null,
+    "source_title": "Smithsonian Libraries and Archives, Nikola Tesla, Letters, 1895–1916 (letters00tesl), autograph letter to Miss Clews, January 16, 1898",
+    "source_url": "https://library.si.edu/digital-library/book/letters00tesl",
+    "facsimile_url": "https://archive.org/details/letters00tesl/page/n0/mode/1up",
+    "facsimile_urls": [
+      "https://archive.org/details/letters00tesl/page/n0/mode/1up",
+      "https://archive.org/details/letters00tesl/page/n1/mode/1up"
+    ],
+    "printed_pages": [
+      "scan leaf 0",
+      "scan leaf 1"
+    ],
+    "source_scope": "Complete autograph letter, two digitized leaves, including dateline, greeting, body and signature; handwritten names have provisional readings.",
+    "status": "extant",
+    "topics": [
+      "science",
+      "personal"
+    ],
+    "mentions": [],
+    "reply_to": null,
+    "notes_sr": "Ручна транскрипција целог писма са два снимка оригиналног рукописа. Имена у списку гостију читају се условно; лично име приматељке није наведено. Дигитални снимак је у јавном домену.",
+    "notes_en": "Complete autograph letter, transcribed from two images of the manuscript. Readings of guest names are provisional; the recipient’s given name is not stated. The digital scan is marked public domain.",
+    "source_sha256": "a765db6d8beae6e10820c23fc59c5dd70dbb950c22205b04ad0f9e9a01fff626",
+    "ocr_status": "manual-working-transcription",
+    "translation_type": null,
+    "translator": null,
+    "rights_status": "public-domain",
+    "rights_source_url": "https://archive.org/details/letters00tesl"
+  }
+]
