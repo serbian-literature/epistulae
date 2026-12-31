@@ -1,0 +1,61 @@
+[
+  {
+    "id": "smithsonian-kerr-page-cooper-tesla-1904-04-08",
+    "group": "archive",
+    "resource": "scan",
+    "title": "Писмо: Kerr, Page & Cooper → Никола Тесла",
+    "sender_id": "kerr-page-cooper",
+    "sender_name_sr": "Kerr, Page & Cooper",
+    "sender_name_en": "Kerr, Page & Cooper",
+    "recipient_id": "nikola-tesla",
+    "recipient_name_sr": "Никола Тесла",
+    "recipient_name_en": "Nikola Tesla",
+    "date": "1904-04-08",
+    "date_label": "8 April 1904",
+    "date_certainty": "exact-as-printed",
+    "place_id": null,
+    "place_sr": null,
+    "place_en": null,
+    "lat": null,
+    "lon": null,
+    "place_certainty": "not-stated-in-letter",
+    "destination_id": "new-york",
+    "destination_sr": "Њујорк",
+    "destination_en": "New York",
+    "destination_lat": 40.7128,
+    "destination_lon": -74.006,
+    "language": "en",
+    "source_language": "en",
+    "text_original": "April 8th, 1904.\n\nNikola Tesla, Esq.,\nNew York, N.Y.\n\nDear Sir:\n\nReplying to your letter of April 8th in which you request us to express briefly our opinion in regard to the validity and scope of a number of patents granted to you, we would say that while we have the greatest confidence in the practical value of the inventions to which the patents relate, which confidence has been confirmed by the developments in the art subsequent to their grant, and by the evident appreciation of some of the earlier inventions on the part of the public by their enforced adoption, we do not feel qualified as experts to pass upon this question, and therefore limit our answer to a consideration of the legal effect of the patents themselves.\n\nThe group of patents first mentioned by you comprises the following:\nNo. 454,622, dated April 25, 1891.\nNo. 462,418, dated Nov. 3, 1891.\nNo. 568,176, dated Sept. 22, 1896.\nNo. 568,178, dated Sept. 22, 1896.\nNo. 568,179, dated Sept. 22, 1896.\nNo. 568,180, dated Sept. 22, 1896.\nNo. 577,670, dated Feb. 23, 1897.\n\nThese patents all refer to methods of producing, regulating and distributing electric energy in a form suited for application to systems of which wireless telegraphy may be taken as the type, or in general where high frequency or a much higher potential than is possible by previously known means, is to be attained. As you were not only the first, to our knowledge, in this field of invention, but were the first to succeed in producing the desired results, by the use of the methods and apparatus of these patents, and as no other successful plan has been proposed by others, so far as we know, these patents must be regarded as controlling of the art, if their claims properly define and cover the inventions to which they relate. This we believe is the fact. The claims were drawn with great care, and with a practically clear field, before us, and we know of no instance in the practical plans proposed in a large number of patents which have been taken out by others subsequently to yours, in which the more important claims have been avoided.\n\nWe know of nothing to anticipate the claims and are of opinion that they are valid.\n\nThe next group of patents to which you refer comprises:\nNo. 645,576, Mar. 20, 1900.\nNo. 649,621, May 15, 1900.\n\nThese two patents cover fully the method and arrangement of apparatus which we understand is indispensable to the practical operation of systems for the transmission of energy without wires. We are of opinion that the validity of these patents is beyond question, and we believe that their effect is controlling.\n\nOf the other patents mentioned by you Nos. 685,953 dated Nov. 5, 1901 and 685,954 of the same date, cover in the broadest terms the storage and transmitted energy, and its periodical discharge for use, which, of course, is not fundamental, nor in all cases indispensable, but nevertheless, we should think, a feature of great practical value. We know of nothing that would invalidate the claims of these patents.\n\nPatents 723,188, dated Mar. 17, 1903 and 725,605 dated April 14, 1903 cover the only practical means of isolating the energy transmitted, as for example in securing secrecy and non-interference in the transmission of signals that has been called to our attention. The patents, we believe, fully and broadly cover the special methods or plan to which they relate, so that their value as a controlling factor in the art could only be impaired by the discovery of some radically different method.\n\nThe value of your Reissued patent No. 11,865 dated Oct. 23, 1900 depends entirely upon the commercial value of the plan of insulating conductors to which it refers, but this is a matter upon which we are not competent to pass an opinion. The patent, we believe, is valid, and the subject matter so far as we have been able to ascertain, is wholly new.\n\nPatent No. 613,809 dated Nov. 8, 1898 for controlling the operation of self propelled vessels or vehicles by electrical impulses transmitted without the use of wires, relates, as you say, to a subject which has been discussed to such an extent in the scientific journals and public press, as to call for no comment from us. Your priority in this line of work, in this country, at least, enabled us to secure very broad and controlling claims in this patent for the invention. We know of nothing that would defeat the claims, nor that could be used to accomplish the same result without infringing them.\n\nThe other patents referred to by you, are for subordinate features which enter as details in your proposed system or are designed to increase its efficiency, and so far as we know, are valid.\n\nIn the above, we have endeavored to comply closely with your request for brevity of expression, and have not attempted to state in detail the grounds upon which our views are based. Should you desire it we shall be glad to go in greater detail into the considerations which have led us to the conclusions above expressed.\n\nYours very truly,\n(Signed) Kerr, Page & Cooper.",
+    "text_sr": null,
+    "text_en": null,
+    "source_title": "Smithsonian Libraries and Archives, Nikola Tesla papers (1904), MSS 002127 A, Kerr, Page & Cooper to Tesla, 8 April 1904",
+    "source_url": "https://library.si.edu/digital-library/book/nikolateslapape00tesl",
+    "facsimile_url": "https://archive.org/details/nikolateslapape00tesl/page/n12/mode/1up",
+    "facsimile_urls": [
+      "https://archive.org/details/nikolateslapape00tesl/page/n12/mode/1up",
+      "https://archive.org/details/nikolateslapape00tesl/page/n14/mode/1up"
+    ],
+    "printed_pages": [
+      "leaf 12 recto",
+      "leaf 14 recto"
+    ],
+    "source_edition_year": 1904,
+    "source_scope": "Complete two-page source witness, typed reply including date, addressee, text and signature; line breaks joined, underline not reproduced.",
+    "status": "extant",
+    "topics": [
+      "science",
+      "business"
+    ],
+    "mentions": [],
+    "reply_to": null,
+    "notes_sr": "Цела двострана копија писма, ручно преписана са дигиталног снимка. Подвлачења нису пренета. Смитсонијанова дигитална копија је у јавном домену.",
+    "notes_en": "Complete two-page typescript witness, manually transcribed from the digitized scan. Underlining is not carried over. The Smithsonian digital copy is marked public domain.",
+    "source_sha256": "b77361e543032160a88459cbef6ca1aa0373316653fc91e322292f07f525da87",
+    "ocr_status": "collated",
+    "translation_type": null,
+    "translator": null,
+    "rights_status": "public-domain",
+    "rights_source_url": "https://archive.org/details/nikolateslapape00tesl"
+  }
+]
