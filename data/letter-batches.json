@@ -1,6 +1,6 @@
 {
-  "version": 121,
-  "count": 4821,
+  "version": 122,
+  "count": 4831,
   "batches": [
     {
       "path": "data/letters.json",
@@ -889,6 +889,12 @@
       "encoding": "gzip",
       "count": 24,
       "source": "18 complete historical letters in Petrović 1882–1884, 6 in SANU official documentary source. Exact original source boundaries and distinct correspondence identities verified."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-17.json.gz",
+      "encoding": "gzip",
+      "count": 10,
+      "source": "Ten distinct whole letters from Petrović 1882–1884, collection of Miloš Obrenović archival correspondence."
     }
   ],
   "translations": [
