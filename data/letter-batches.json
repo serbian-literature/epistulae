@@ -1,6 +1,6 @@
 {
-  "version": 126,
-  "count": 4915,
+  "version": 127,
+  "count": 4922,
   "batches": [
     {
       "path": "data/letters.json",
@@ -919,6 +919,12 @@
       "encoding": "gzip",
       "count": 4,
       "source": "Four distinct correspondence originals Janko Drašković–Sava Tekelija (1841), Letopis Matice srpske 107 and 109. Facsimile-verified printed witnesses."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-22.json.gz",
+      "encoding": "gzip",
+      "count": 7,
+      "source": "Seven complete original historical letters, Tvrtković 1842–1843, Laza Lazarević 1873, and Miletić–Đorđević, 1847–1854. Independent printed historical scan evidence."
     }
   ],
   "translations": [
