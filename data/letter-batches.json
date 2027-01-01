@@ -1,6 +1,6 @@
 {
-  "version": 123,
-  "count": 4855,
+  "version": 124,
+  "count": 4893,
   "batches": [
     {
       "path": "data/letters.json",
@@ -901,6 +901,12 @@
       "encoding": "gzip",
       "count": 24,
       "source": "24 complete historical original letters from Milović (1950), Šafařík (1893–94), Gerov (1911), Hadži-Vasiljević (1928). Cross-corpus uniqueness checked."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-19.json.gz",
+      "encoding": "gzip",
+      "count": 38,
+      "source": "38 complete historical original letters from Milović and Dragićević 1950 archival editions and one Šafařík 1894. Printed boundaries and distinct letter identities checked."
     }
   ],
   "translations": [
