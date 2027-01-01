@@ -1,6 +1,6 @@
 {
-  "version": 130,
-  "count": 4959,
+  "version": 131,
+  "count": 4976,
   "batches": [
     {
       "path": "data/letters.json",
@@ -943,6 +943,12 @@
       "encoding": "gzip",
       "count": 15,
       "source": "15 full signed original Laza Kostić letters to Jovan Bošković, 1879–1891, Glasnik Istorijskog društva u Novom Sadu, 1931, exact BMS scan boundaries. One postcard excluded."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-26.json.gz",
+      "encoding": "gzip",
+      "count": 17,
+      "source": "Ten authentic signed letters of Jelena J. Dimitrijević to Lujza St. Jakšić, Pisma iz Soluna (1908), original periodical witnesses and 1918 alternate scan; seven further original Kostić–Bošković letters from 1930 historical Glasnik. Boundaries verified."
     }
   ],
   "translations": [
