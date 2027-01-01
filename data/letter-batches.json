@@ -1,6 +1,6 @@
 {
-  "version": 125,
-  "count": 4911,
+  "version": 126,
+  "count": 4915,
   "batches": [
     {
       "path": "data/letters.json",
@@ -913,6 +913,12 @@
       "encoding": "gzip",
       "count": 18,
       "source": "18 complete distinct Petar I historical letters; Dragićević, Dokumenta iz arhive crnogorskih guvernadura VI (1950), numbered archival originals; printed boundaries checked."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-21.json.gz",
+      "encoding": "gzip",
+      "count": 4,
+      "source": "Four distinct correspondence originals Janko Drašković–Sava Tekelija (1841), Letopis Matice srpske 107 and 109. Facsimile-verified printed witnesses."
     }
   ],
   "translations": [
