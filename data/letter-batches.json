@@ -1,6 +1,6 @@
 {
-  "version": 120,
-  "count": 4797,
+  "version": 121,
+  "count": 4821,
   "batches": [
     {
       "path": "data/letters.json",
@@ -883,6 +883,12 @@
       "encoding": "gzip",
       "count": 13,
       "source": "Ten original Strossmayer–Novaković letters from 1907 publication; three individually verified original official letters from SANU diplomatic edition."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-16.json.gz",
+      "encoding": "gzip",
+      "count": 24,
+      "source": "18 complete historical letters in Petrović 1882–1884, 6 in SANU official documentary source. Exact original source boundaries and distinct correspondence identities verified."
     }
   ],
   "translations": [
