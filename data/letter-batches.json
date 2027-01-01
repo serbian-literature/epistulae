@@ -1,6 +1,6 @@
 {
-  "version": 131,
-  "count": 4976,
+  "version": 132,
+  "count": 4986,
   "batches": [
     {
       "path": "data/letters.json",
@@ -949,6 +949,12 @@
       "encoding": "gzip",
       "count": 17,
       "source": "Ten authentic signed letters of Jelena J. Dimitrijević to Lujza St. Jakšić, Pisma iz Soluna (1908), original periodical witnesses and 1918 alternate scan; seven further original Kostić–Bošković letters from 1930 historical Glasnik. Boundaries verified."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-27.json.gz",
+      "encoding": "gzip",
+      "count": 10,
+      "source": "Eight Kostić–Bošković and two Stevan Sremac original signed letters, historical 1930 Glasnik Istorijskog društva, BMS facsimile and exact source boundaries."
     }
   ],
   "translations": [
