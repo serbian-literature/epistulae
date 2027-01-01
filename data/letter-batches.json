@@ -1,6 +1,6 @@
 {
-  "version": 127,
-  "count": 4922,
+  "version": 128,
+  "count": 4937,
   "batches": [
     {
       "path": "data/letters.json",
@@ -925,6 +925,12 @@
       "encoding": "gzip",
       "count": 7,
       "source": "Seven complete original historical letters, Tvrtković 1842–1843, Laza Lazarević 1873, and Miletić–Đorđević, 1847–1854. Independent printed historical scan evidence."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-23.json.gz",
+      "encoding": "gzip",
+      "count": 15,
+      "source": "Nine Knićanin–Stefanović Vilovski originals, Godišnjica Nikole Čupića 1910 (1849), and six further complete original Miletić letters (1921). Distinct original witnesses and boundaries verified."
     }
   ],
   "translations": [
