@@ -1,6 +1,6 @@
 {
-  "version": 117,
-  "count": 4769,
+  "version": 118,
+  "count": 4784,
   "batches": [
     {
       "path": "data/letters.json",
@@ -871,6 +871,12 @@
       "count": 7,
       "encoding": "gzip",
       "source": "Complete historical letter originals from licensed scholarly editions: Philologia Mediana, Historijski zbornik, Diacovensia."
+    },
+    {
+      "path": "data/batches/official-historical-letters-20270101-14.json.gz",
+      "encoding": "gzip",
+      "count": 15,
+      "source": "Historical signed official letters, SANU printed diplomatic edition and 1930 Austrian documentary edition; exact source-page boundaries checked."
     }
   ],
   "translations": [
