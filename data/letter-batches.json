@@ -1,6 +1,6 @@
 {
-  "version": 129,
-  "count": 4944,
+  "version": 130,
+  "count": 4959,
   "batches": [
     {
       "path": "data/letters.json",
@@ -937,6 +937,12 @@
       "encoding": "gzip",
       "count": 7,
       "source": "Seven complete original historical letters: Skadar community to Meletije, Tesla to Electrical Engineer, five further Miletić letters. Facsimile-verified historical printed witnesses."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-25.json.gz",
+      "encoding": "gzip",
+      "count": 15,
+      "source": "15 full signed original Laza Kostić letters to Jovan Bošković, 1879–1891, Glasnik Istorijskog društva u Novom Sadu, 1931, exact BMS scan boundaries. One postcard excluded."
     }
   ],
   "translations": [
