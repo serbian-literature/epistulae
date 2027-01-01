@@ -1,6 +1,6 @@
 {
-  "version": 124,
-  "count": 4893,
+  "version": 125,
+  "count": 4911,
   "batches": [
     {
       "path": "data/letters.json",
@@ -907,6 +907,12 @@
       "encoding": "gzip",
       "count": 38,
       "source": "38 complete historical original letters from Milović and Dragićević 1950 archival editions and one Šafařík 1894. Printed boundaries and distinct letter identities checked."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-20.json.gz",
+      "encoding": "gzip",
+      "count": 18,
+      "source": "18 complete distinct Petar I historical letters; Dragićević, Dokumenta iz arhive crnogorskih guvernadura VI (1950), numbered archival originals; printed boundaries checked."
     }
   ],
   "translations": [
