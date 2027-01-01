@@ -1,6 +1,6 @@
 {
-  "version": 118,
-  "count": 4784,
+  "version": 119,
+  "count": 4797,
   "batches": [
     {
       "path": "data/letters.json",
@@ -877,6 +877,12 @@
       "encoding": "gzip",
       "count": 15,
       "source": "Historical signed official letters, SANU printed diplomatic edition and 1930 Austrian documentary edition; exact source-page boundaries checked."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-15.json.gz",
+      "encoding": "gzip",
+      "count": 13,
+      "source": "Ten original Strossmayer–Novaković letters from 1907 publication; three individually verified original official letters from SANU diplomatic edition."
     }
   ],
   "translations": [
