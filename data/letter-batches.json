@@ -1,6 +1,6 @@
 {
-  "version": 122,
-  "count": 4831,
+  "version": 123,
+  "count": 4855,
   "batches": [
     {
       "path": "data/letters.json",
@@ -895,6 +895,12 @@
       "encoding": "gzip",
       "count": 10,
       "source": "Ten distinct whole letters from Petrović 1882–1884, collection of Miloš Obrenović archival correspondence."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-18.json.gz",
+      "encoding": "gzip",
+      "count": 24,
+      "source": "24 complete historical original letters from Milović (1950), Šafařík (1893–94), Gerov (1911), Hadži-Vasiljević (1928). Cross-corpus uniqueness checked."
     }
   ],
   "translations": [
