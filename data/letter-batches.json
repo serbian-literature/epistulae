@@ -1,6 +1,6 @@
 {
-  "version": 128,
-  "count": 4937,
+  "version": 129,
+  "count": 4944,
   "batches": [
     {
       "path": "data/letters.json",
@@ -931,6 +931,12 @@
       "encoding": "gzip",
       "count": 15,
       "source": "Nine Knićanin–Stefanović Vilovski originals, Godišnjica Nikole Čupića 1910 (1849), and six further complete original Miletić letters (1921). Distinct original witnesses and boundaries verified."
+    },
+    {
+      "path": "data/batches/historical-letters-20270101-24.json.gz",
+      "encoding": "gzip",
+      "count": 7,
+      "source": "Seven complete original historical letters: Skadar community to Meletije, Tesla to Electrical Engineer, five further Miletić letters. Facsimile-verified historical printed witnesses."
     }
   ],
   "translations": [
